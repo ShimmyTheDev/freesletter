@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "freesletter/signup",
+  "title": "Newsletter signup",
+  "category": "widgets",
+  "icon": "email",
+  "description": "A form to join your newsletter.",
+  "keywords": ["newsletter", "email", "subscribe"],
+  "textdomain": "freesletter",
+  "attributes": {
+    "heading": { "type": "string", "default": "" },
+    "description": { "type": "string", "default": "" },
+    "lists": { "type": "array", "items": { "type": "number" }, "default": [] },
+    "choose": { "type": "boolean", "default": false }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": { "background": true, "text": true },
+    "spacing": { "margin": true, "padding": true }
+  },
+  "editorScript": "freesletter-block",
+  "editorStyle": "freesletter-form"
+}

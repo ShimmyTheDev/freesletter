@@ -1,0 +1,46 @@
+name: Release
+# Push a tag such as v1.2.0 to publish a release on GitHub and, once set up, on WordPress.org.
+# Sites with the plugin then see the update. Tags such as v1.2.0-beta go to GitHub only.
+on:
+  push:
+    tags: ['v*']
+permissions: {}
+jobs:
+  tests:
+    permissions: { contents: read }
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: bin/setup.sh && bin/test.sh
+  release:
+    needs: tests
+    permissions: { contents: write }
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: bin/build.sh "${GITHUB_REF_NAME#v}"
+      - name: Publish
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          flag=""; case "$GITHUB_REF_NAME" in *-*) flag="--prerelease";; esac
+          gh release create "$GITHUB_REF_NAME" dist/freesletter.zip --title "$GITHUB_REF_NAME" --notes-file dist/notes.md --generate-notes --verify-tag $flag
+  wordpress-org:
+    needs: release
+    # Off until WordPress.org has approved the plugin. See "WordPress.org" in CONTRIBUTING.md.
+    if: vars.WPORG_DEPLOY == 'true' && !contains(github.ref_name, '-')
+    permissions: { contents: read }
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: sudo apt-get update -q && sudo apt-get install -qy subversion
+      - run: bin/build.sh "${GITHUB_REF_NAME#v}"
+      - run: bin/deploy-wporg.sh "${GITHUB_REF_NAME#v}"
+        env:
+          SVN_USERNAME: ${{ secrets.WPORG_SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.WPORG_SVN_PASSWORD }}

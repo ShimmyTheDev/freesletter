@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or help
+    url: https://github.com/ShimmyTheDev/freesletter/discussions
+    about: Ask how to do something, or show what you made.
+  - name: Security problem
+    url: https://github.com/ShimmyTheDev/freesletter/security/advisories/new
+    about: Report it privately, so it can be fixed before others learn of it.

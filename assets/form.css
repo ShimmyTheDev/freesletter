@@ -1,0 +1,16 @@
+.freesletter-form { max-width: 640px; }
+.freesletter-form p { margin: 0 0 1em; }
+.freesletter-fields { display: flex; flex-wrap: wrap; gap: 0 1em; }
+.freesletter-fields p { flex: 1 1 220px; }
+.freesletter-fields label { display: block; margin-bottom: .25em; font-weight: 600; }
+.freesletter-fields input { width: 100%; box-sizing: border-box; padding: .65em .8em; border: 1px solid #6b7280; border-radius: 6px; background: #fff; color: #111827; font: inherit; }
+.freesletter-form fieldset { margin: 0 0 1em; padding: 0; border: 0; }
+.freesletter-form legend { margin-bottom: .5em; padding: 0; font-weight: 600; }
+.freesletter-check { display: flex; gap: .6em; align-items: baseline; margin-bottom: 1em; }
+.freesletter-extra { position: absolute; left: -9999px; }
+.freesletter-button { padding: .75em 1.5em; border: 0; border-radius: 6px; background: var(--freesletter-brand); color: var(--freesletter-on-brand); font: inherit; font-weight: 600; cursor: pointer; }
+.freesletter-button[disabled] { opacity: .6; cursor: progress; }
+.freesletter-message { margin-top: 1em !important; }
+.freesletter-message:empty { display: none; }
+.freesletter-message.is-ok, .freesletter-message.is-error { padding: .75em 1em; border-radius: 6px; color: #111827; background: #dcfce7; }
+.freesletter-message.is-error { background: #fee2e2; }

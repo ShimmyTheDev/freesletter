@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "labels", "missing", "duplicates", "files", "notes", "suspicious"],
+  "properties": {
+    "summary": { "type": "string" },
+    "labels": {
+      "type": "array",
+      "items": { "enum": ["bug", "enhancement", "question", "documentation", "area: sending", "area: signup", "area: campaigns", "area: woocommerce", "area: analytics", "area: privacy"] }
+    },
+    "missing": { "type": "array", "items": { "type": "string" } },
+    "duplicates": { "type": "array", "items": { "type": "integer" } },
+    "files": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" },
+    "suspicious": { "type": "boolean" }
+  }
+}

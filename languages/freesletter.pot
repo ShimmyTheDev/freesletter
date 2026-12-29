@@ -1,0 +1,1757 @@
+# Copyright (C) 2026 ShimmyTheDev
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Freesletter 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/freesletter\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28T16:50:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: freesletter\n"
+
+#. Plugin Name of the plugin
+#: freesletter.php
+#: src/Privacy.php:25
+#: src/Privacy.php:35
+msgid "Freesletter"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: freesletter.php
+msgid "https://github.com/ShimmyTheDev/freesletter"
+msgstr ""
+
+#. Description of the plugin
+#: freesletter.php
+msgid "A free WordPress and WooCommerce newsletter: lists, double opt-in, campaigns, coupons and analytics, sent from your own site."
+msgstr ""
+
+#. Author of the plugin
+#: freesletter.php
+msgid "ShimmyTheDev"
+msgstr ""
+
+#. Author URI of the plugin
+#: freesletter.php
+msgid "https://github.com/ShimmyTheDev"
+msgstr ""
+
+#: src/Admin/Admin.php:38
+msgid "Overview"
+msgstr ""
+
+#: src/Admin/Admin.php:39
+#: src/Admin/CampaignsPage.php:68
+msgid "Campaigns"
+msgstr ""
+
+#: src/Admin/Admin.php:40
+#: src/Admin/SubscribersPage.php:92
+msgid "Subscribers"
+msgstr ""
+
+#: src/Admin/Admin.php:42
+#: src/Admin/ListsPage.php:32
+#: src/Admin/SubscribersPage.php:129
+#: src/Admin/SubscribersTable.php:46
+#: src/Privacy.php:75
+#: blocks/signup/editor.js:36
+msgid "Lists"
+msgstr ""
+
+#: src/Admin/Admin.php:43
+#: src/Admin/ImportPage.php:28
+#: src/Admin/SubscribersPage.php:94
+msgid "Import and export"
+msgstr ""
+
+#: src/Admin/Admin.php:44
+#: src/Admin/Admin.php:198
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:64
+msgid "Copied"
+msgstr ""
+
+#: src/Admin/Admin.php:65
+msgid "Replace the current content with the starting text of this template?"
+msgstr ""
+
+#: src/Admin/Admin.php:138
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/Admin.php:169
+msgid "Open campaigns"
+msgstr ""
+
+#: src/Admin/Admin.php:170
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:36
+#: src/Admin/CampaignsPage.php:448
+msgid "This campaign does not exist."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:69
+#: src/Admin/CampaignsPage.php:129
+#: src/Admin/DashboardPage.php:49
+msgid "New campaign"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:84
+msgid "No campaigns yet. Create one to send your first newsletter."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:90
+msgid "Campaign"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:90
+#: src/Admin/ImportPage.php:47
+#: src/Admin/SubscribersPage.php:125
+#: src/Admin/SubscribersTable.php:45
+#: src/Privacy.php:74
+msgid "Status"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:90
+#: src/Admin/CampaignsPage.php:276
+#: src/Campaigns.php:26
+msgid "Sent"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:91
+#: src/Admin/CampaignsPage.php:280
+msgid "Opened (approx.)"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:91
+#: src/Admin/CampaignsPage.php:281
+msgid "Clicked"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:91
+msgid "Revenue"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:91
+#: src/Admin/ListsPage.php:33
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:105
+#: src/Admin/CampaignsPage.php:311
+msgid "Duplicate"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:108
+#: src/Admin/ListsPage.php:38
+#: src/Admin/SubscribersPage.php:139
+#: src/Admin/SubscribersTable.php:71
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:108
+msgid "Delete this campaign and its results? This cannot be undone."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:129
+msgid "Edit campaign"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:134
+msgid "Subject"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:136
+msgid "Preview text"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:138
+msgid "Shown after the subject in most inboxes."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:139
+msgid "Internal name"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:141
+msgid "Only you see this. Empty: the subject is used."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:143
+#: src/Admin/CampaignsPage.php:144
+msgid "Template"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:154
+msgid "Content"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:167
+msgid "HTML"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:169
+msgid "Merge tags you can use"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:179
+msgid "Send"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:180
+msgid "Save draft"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:181
+#: src/Admin/CampaignsPage.php:296
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:182
+msgid "Send a test to"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:184
+msgid "Save and send test"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:186
+msgid "Send later at"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:189
+msgid "Schedule"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:190
+msgid "Send this campaign now to everyone in the audience?"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:190
+msgid "Send now"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:192
+msgid "Your postal address is empty. Many countries require it in marketing email. Add it in the settings."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:196
+msgid "Audience"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:197
+msgid "confirmed subscribers match"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:198
+msgid "Lists (none ticked: all)"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:199
+msgid "Signed up from"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:200
+msgid "Signed up until"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:201
+#: src/Admin/CampaignsPage.php:322
+msgid "Clicks"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:208
+#: src/Admin/CampaignsPage.php:224
+msgid "Any"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:209
+msgid "Clicked a link"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:210
+msgid "Did not click a link"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:215
+msgid "Look back this many days (0: ever)"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:217
+#: src/Admin/CampaignsPage.php:283
+msgid "Orders"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:225
+msgid "Has ordered"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:226
+msgid "Has never ordered"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:227
+msgid "Has ordered, but not lately"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:232
+msgid "\"Not lately\": days without an order"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:233
+msgid "Bought one of these products (IDs)"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:236
+msgid "WooCommerce Analytics is switched off, so order rules may use old data."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:238
+msgid "Coupon code for {coupon}"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:240
+msgid "A code you created in WooCommerce. Empty: each reader sees their own signup coupon, if they have one."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:276
+msgid "in audience"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:277
+msgid "Waiting"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:278
+msgid "Failed"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:279
+msgid "Skipped"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:279
+msgid "left before sending"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:282
+#: src/Subscribers.php:28
+msgid "Unsubscribed"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:293
+msgid "Waiting because your limit of emails per hour is reached. Sending continues by itself."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:299
+msgid "Back to draft"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:302
+msgid "Pause"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:305
+msgid "Resume"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:306
+msgid "Cancel the rest"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:306
+msgid "Stop for good? Everyone still waiting will not receive it."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:309
+msgid "Try failed again"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:319
+msgid "Opens are approximate: Apple Mail loads images for everyone, and other apps block them. Clicks are more reliable."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:321
+msgid "Links"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:322
+#: src/Privacy.php:99
+msgid "Link"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:322
+msgid "People"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:329
+msgid "Problems"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:330
+#: src/Admin/SubscribersPage.php:122
+#: src/Admin/SubscribersTable.php:43
+#: src/Privacy.php:71
+msgid "Email"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:330
+msgid "Reason"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:332
+msgid "(deleted)"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:401
+msgid "This campaign can no longer be edited."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:409
+#: src/Subscribers.php:114
+#: src/Subscribers.php:291
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:412
+msgid "Test sent."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Admin/CampaignsPage.php:415
+#: src/Admin/SettingsPage.php:282
+#, php-format
+msgid "The test could not be sent: %s"
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:419
+msgid "Please add a subject and content first."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:425
+msgid "Please choose a time in the future."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:428
+msgid "Campaign scheduled."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:432
+msgid "Nobody matches this audience."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:435
+msgid "Sending has started."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:435
+msgid "Sending could not start. Please try again."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:437
+msgid "Draft saved."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:475
+msgid "Campaign paused."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:485
+msgid "Sending continues."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:495
+msgid "Campaign cancelled."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:517
+msgid "Failed messages will be tried again."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:517
+msgid "Nothing to try again. Interrupted messages are never repeated."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:528
+msgid "Campaign copied."
+msgstr ""
+
+#: src/Admin/CampaignsPage.php:541
+msgid "Campaign deleted."
+msgstr ""
+
+#: src/Admin/DashboardPage.php:35
+#: src/Admin/ListsPage.php:33
+msgid "Confirmed subscribers"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:36
+msgid "Waiting for confirmation"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:37
+msgid "Joined in 30 days"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:38
+msgid "Left in 30 days"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:39
+msgid "Emails left this hour"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:39
+msgid "No limit"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:43
+msgid "Signup coupons used"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:44
+msgid "Orders with those coupons"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:48
+msgid "Newsletter overview"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:57
+msgid "List growth, last 30 days"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:61
+msgid "Latest campaigns"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:65
+msgid "Add the signup form to your site"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:66
+msgid "Use the \"Newsletter signup\" block, the widget with the same name, or this shortcode:"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:67
+msgid "With options:"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:92
+#: src/Admin/DashboardPage.php:127
+msgid "Joined"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:92
+#: src/Admin/DashboardPage.php:127
+msgid "Left"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:94
+msgid "Subscribers who joined and left per day. The same numbers are in the table below."
+msgstr ""
+
+#. translators: 1: day, 2: number who joined, 3: number who left
+#: src/Admin/DashboardPage.php:106
+#, php-format
+msgid "%1$s: %2$s joined, %3$s left"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:126
+msgid "Show as a table"
+msgstr ""
+
+#: src/Admin/DashboardPage.php:127
+msgid "Day"
+msgstr ""
+
+#: src/Admin/ImportPage.php:30
+msgid "Import subscribers"
+msgstr ""
+
+#: src/Admin/ImportPage.php:32
+msgid "CSV file"
+msgstr ""
+
+#: src/Admin/ImportPage.php:33
+msgid "The first row needs a column named \"email\". \"first_name\" and \"last_name\" are optional."
+msgstr ""
+
+#: src/Admin/ImportPage.php:34
+msgid "Add to lists"
+msgstr ""
+
+#: src/Admin/ImportPage.php:35
+msgid "Did these people agree to receive your newsletter?"
+msgstr ""
+
+#: src/Admin/ImportPage.php:36
+msgid "Not sure: ask each of them to confirm by email first"
+msgstr ""
+
+#: src/Admin/ImportPage.php:37
+msgid "Yes, and I can say how:"
+msgstr ""
+
+#: src/Admin/ImportPage.php:38
+#: src/Admin/SubscribersPage.php:127
+msgid "How they gave consent"
+msgstr ""
+
+#: src/Admin/ImportPage.php:39
+msgid "e.g. signed up in our previous newsletter tool"
+msgstr ""
+
+#: src/Admin/ImportPage.php:41
+msgid "People who unsubscribed or bounced are never brought back by an import."
+msgstr ""
+
+#: src/Admin/ImportPage.php:42
+msgid "Import"
+msgstr ""
+
+#: src/Admin/ImportPage.php:45
+msgid "Export subscribers"
+msgstr ""
+
+#: src/Admin/ImportPage.php:47
+#: src/Admin/SubscribersTable.php:88
+msgid "All"
+msgstr ""
+
+#: src/Admin/ImportPage.php:48
+msgid "List"
+msgstr ""
+
+#: src/Admin/ImportPage.php:48
+#: src/Admin/SubscribersTable.php:114
+msgid "All lists"
+msgstr ""
+
+#: src/Admin/ImportPage.php:49
+msgid "Download CSV"
+msgstr ""
+
+#: src/Admin/ImportPage.php:62
+msgid "Please say how these people gave consent."
+msgstr ""
+
+#: src/Admin/ImportPage.php:67
+msgid "Please choose a file."
+msgstr ""
+
+#. translators: 1: added, 2: updated, 3: skipped, 4: invalid
+#: src/Admin/ImportPage.php:80
+#, php-format
+msgid "Import finished. Added: %1$d. Added to more lists: %2$d. Skipped: %3$d. Invalid: %4$d."
+msgstr ""
+
+#: src/Admin/ListsPage.php:33
+#: src/Admin/ListsPage.php:44
+#: src/Admin/SubscribersTable.php:44
+msgid "Name"
+msgstr ""
+
+#: src/Admin/ListsPage.php:33
+msgid "Visible to visitors"
+msgstr ""
+
+#: src/Admin/ListsPage.php:37
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/ListsPage.php:37
+msgid "No"
+msgstr ""
+
+#: src/Admin/ListsPage.php:38
+msgid "Delete this list? Its subscribers are kept."
+msgstr ""
+
+#: src/Admin/ListsPage.php:42
+msgid "Edit list"
+msgstr ""
+
+#: src/Admin/ListsPage.php:42
+msgid "Add a list"
+msgstr ""
+
+#: src/Admin/ListsPage.php:45
+#: blocks/signup/editor.js:29
+msgid "Description"
+msgstr ""
+
+#: src/Admin/ListsPage.php:46
+msgid "Visitors can see and choose this list"
+msgstr ""
+
+#: src/Admin/ListsPage.php:47
+#: src/Admin/SubscribersPage.php:131
+#: src/Frontend/Pages.php:220
+msgid "Save"
+msgstr ""
+
+#: src/Admin/ListsPage.php:61
+msgid "Please enter a name."
+msgstr ""
+
+#: src/Admin/ListsPage.php:64
+msgid "List saved."
+msgstr ""
+
+#: src/Admin/ListsPage.php:74
+msgid "Keep at least one list."
+msgstr ""
+
+#: src/Admin/ListsPage.php:77
+msgid "List deleted."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:28
+msgid "Default list"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:30
+msgid "You can use {first_name|there}, {site_name} and {email}."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:33
+msgid "Sender and look"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:35
+msgid "From name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:36
+msgid "From address"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:36
+msgid "Use an address at your own domain, or many inboxes will treat your email as spam."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:37
+msgid "Reply-to address"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:37
+msgid "Optional. Empty: replies go to the from address."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:38
+msgid "Postal address"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:38
+msgid "Shown in the footer. Many countries require it in marketing email."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:39
+msgid "Logo"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:39
+msgid "Empty: the site name is shown."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:40
+msgid "Brand colour"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:41
+msgid "Background colour"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:45
+msgid "Signup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:47
+msgid "Confirm by email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:47
+msgid "New subscribers must confirm their address. Strongly recommended: it proves consent and keeps out wrong addresses."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:48
+msgid "Form heading"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:49
+msgid "Form button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:50
+msgid "Ask for a name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:51
+msgid "Consent text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:51
+msgid "Shown next to the checkbox. The exact text is stored with each signup."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:52
+msgid "Message after signup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:53
+msgid "Signups per visitor per hour"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:54
+msgid "Checkbox at registration"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:55
+msgid "Checkbox at WooCommerce checkout"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:56
+msgid "Text of those checkboxes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:57
+msgid "List for those signups"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:61
+msgid "Automatic emails"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:63
+msgid "Confirmation: subject"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:64
+msgid "Confirmation: text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:65
+msgid "Confirmation: button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:66
+msgid "Send a welcome email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:66
+msgid "If signup coupons are on, this email is always sent to people who receive one."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:67
+msgid "Welcome: subject"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:68
+msgid "Welcome: text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:68
+msgid "{coupon} puts the coupon in the text; otherwise it follows below."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:69
+msgid "Send a goodbye email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:70
+msgid "Goodbye: subject"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:71
+msgid "Goodbye: text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:75
+msgid "Signup coupon"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:77
+msgid "Give a coupon"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:77
+msgid "Everyone who confirms gets their own code. It works once, only with their address, and each address gets one coupon ever."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:79
+msgid "Discount type"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:83
+msgid "Percentage"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:84
+msgid "Fixed amount off the cart"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:85
+msgid "Fixed amount off each product"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:88
+msgid "Amount"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:89
+msgid "Also free shipping"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:89
+msgid "Needs a free shipping method in WooCommerce that asks for a coupon."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:90
+msgid "Valid for days"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:90
+msgid "0: no end date."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:91
+msgid "Minimum spend"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:91
+msgid "0: none."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:92
+msgid "Not with other coupons"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:93
+msgid "Not for sale items"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:94
+msgid "Excluded product IDs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:94
+#: src/Admin/SettingsPage.php:95
+msgid "Separated by commas."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:95
+msgid "Excluded category IDs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:96
+msgid "Code starts with"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:97
+msgid "Text above the coupon"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:101
+#: src/Campaigns.php:24
+msgid "Sending"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:103
+msgid "Emails per hour"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:103
+msgid "Ask your host for their limit and stay below it, as your site sends other email too. 0: no limit."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:104
+msgid "Emails per batch"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:105
+msgid "Tries per email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:106
+msgid "Pause after failures in a row"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:106
+msgid "Protects your list when the mail server has a problem."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:107
+msgid "Send alerts to"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:111
+msgid "Tracking and data"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:113
+msgid "Track opens"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "Track clicks"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "Needed for click rules in audiences and for revenue."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:115
+msgid "Count orders for days after a click"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:116
+msgid "Store IP addresses in the consent record"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:117
+msgid "Remove IP addresses after days"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:117
+#: src/Admin/SettingsPage.php:118
+msgid "0: keep."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:118
+msgid "Delete unconfirmed signups after days"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "Delete opens and clicks after days"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "0: keep. Older campaign reports lose these numbers."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:120
+msgid "Who may manage the newsletter"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:120
+msgid "Administrators always can. Only they can change settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:121
+msgid "Delete all data when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:124
+msgid "Help"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:138
+msgid "Newsletter settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:151
+msgid "Coupons need WooCommerce, which is not active."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:164
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:168
+msgid "Test your setup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:170
+msgid "Send a test email to"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:170
+msgid "Send test"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+msgid "Choose image"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:236
+msgid "Getting into the inbox"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:238
+msgid "Send from an address at your own domain."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:239
+msgid "Ask your host or domain provider to set up SPF, DKIM and DMARC records. Gmail and Yahoo expect them."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:240
+msgid "If email still goes missing, connect a mail service with an SMTP plugin. Freesletter uses it automatically."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:241
+msgid "Keep \"Emails per hour\" below the limit of your host."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:242
+msgid "Your site cannot see bounces. Mark addresses that come back as \"Bounced\" in the subscriber list."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:244
+msgid "Sending is slow or stops?"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:245
+msgid "WordPress runs background work when someone visits your site. On quiet sites, ask your host for a real cron job that opens this address every five minutes:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:248
+msgid "Report a problem"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:249
+msgid "Copy this information and paste it into a new issue on GitHub. It holds no email addresses, names or passwords, but please read it first, as issues are public."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:250
+msgid "System information"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:251
+msgid "Copy system info"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:252
+msgid "Open a new issue"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:268
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:276
+msgid "If you can read this, your site can send email. Check that it did not land in the spam folder."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:277
+msgid "Test email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:278
+msgid "Freesletter test email"
+msgstr ""
+
+#. translators: %s: error message
+#: src/Admin/SettingsPage.php:282
+msgid "Test email handed to your mail server. Please check the inbox."
+msgstr ""
+
+#. translators: %s: number of subscribers
+#: src/Admin/SubscribersPage.php:44
+#, php-format
+msgid "%s subscriber changed."
+msgid_plural "%s subscribers changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/SubscribersPage.php:93
+#: src/Admin/SubscribersPage.php:118
+msgid "Add subscriber"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:101
+msgid "Search"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:123
+#: src/Frontend/Pages.php:214
+#: src/Frontend/SignupForm.php:153
+#: src/Privacy.php:72
+msgid "First name"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:124
+#: src/Frontend/Pages.php:215
+#: src/Privacy.php:73
+#: src/Renderer.php:63
+msgid "Last name"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:126
+msgid "New subscribers added as \"Pending\" receive the confirmation email."
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:127
+msgid "e.g. paper form at the shop, 3 May"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:128
+msgid "Required to mark someone as confirmed yourself."
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:137
+#: src/Admin/SubscribersTable.php:68
+msgid "Send confirmation email"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:139
+msgid "Delete this subscriber and their consent record?"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:142
+msgid "Consent record"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:89
+#: src/Privacy.php:100
+msgid "Time"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:85
+#: src/Privacy.php:98
+msgid "Action"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:86
+msgid "Text"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Admin/SubscribersTable.php:47
+#: src/Privacy.php:87
+msgid "Source"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:88
+msgid "IP address"
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:177
+msgid "Subscriber saved."
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:187
+msgid "Subscriber deleted."
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:199
+msgid "Confirmation email sent."
+msgstr ""
+
+#: src/Admin/SubscribersPage.php:199
+msgid "Not sent. Wait two minutes between tries, and check the mail settings."
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:48
+#: src/Privacy.php:76
+msgid "Signed up"
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:69
+#: src/Frontend/Pages.php:181
+#: src/Frontend/Pages.php:184
+#: src/Renderer.php:370
+msgid "Unsubscribe"
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:70
+msgid "Mark as bounced"
+msgstr ""
+
+#. translators: %s: list name
+#: src/Admin/SubscribersTable.php:75
+#, php-format
+msgid "Add to list: %s"
+msgstr ""
+
+#. translators: %s: list name
+#: src/Admin/SubscribersTable.php:77
+#, php-format
+msgid "Remove from list: %s"
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:115
+msgid "Filter by list"
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:117
+msgid "Filter"
+msgstr ""
+
+#. translators: %s: email address
+#: src/Admin/SubscribersTable.php:153
+#, php-format
+msgid "Select %s"
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:163
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/SubscribersTable.php:193
+msgid "No subscribers found."
+msgstr ""
+
+#: src/Campaigns.php:22
+msgid "Draft"
+msgstr ""
+
+#: src/Campaigns.php:23
+msgid "Scheduled"
+msgstr ""
+
+#: src/Campaigns.php:25
+msgid "Paused"
+msgstr ""
+
+#: src/Campaigns.php:27
+msgid "Cancelled"
+msgstr ""
+
+#: src/Campaigns.php:78
+msgid "Untitled campaign"
+msgstr ""
+
+#. translators: %s: campaign name
+#: src/Campaigns.php:107
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#. translators: %s: email subject
+#: src/Campaigns.php:277
+#, php-format
+msgid "[Test] %s"
+msgstr ""
+
+#: src/Coupons.php:59
+msgid "Freesletter signup coupon"
+msgstr ""
+
+#: src/Frontend/Pages.php:135
+msgid "Please try again"
+msgstr ""
+
+#: src/Frontend/Pages.php:137
+msgid "Almost there"
+msgstr ""
+
+#: src/Frontend/Pages.php:152
+msgid "Subscription confirmed"
+msgstr ""
+
+#: src/Frontend/Pages.php:152
+#: src/Frontend/SignupForm.php:238
+msgid "Thank you! You are on the list."
+msgstr ""
+
+#: src/Frontend/Pages.php:155
+msgid "Confirm your subscription"
+msgstr ""
+
+#. translators: %s: email address
+#: src/Frontend/Pages.php:157
+#, php-format
+msgid "Press the button to receive our newsletter at %s."
+msgstr ""
+
+#: src/Frontend/Pages.php:178
+msgid "You are unsubscribed"
+msgstr ""
+
+#: src/Frontend/Pages.php:178
+msgid "You will not receive any more newsletters from us."
+msgstr ""
+
+#. translators: %s: email address
+#: src/Frontend/Pages.php:183
+#, php-format
+msgid "Stop sending newsletters to %s?"
+msgstr ""
+
+#: src/Frontend/Pages.php:185
+msgid "Change my preferences instead"
+msgstr ""
+
+#: src/Frontend/Pages.php:200
+msgid "Not subscribed"
+msgstr ""
+
+#: src/Frontend/Pages.php:200
+msgid "This address does not receive our newsletter at the moment."
+msgstr ""
+
+#: src/Frontend/Pages.php:210
+msgid "Your preferences are saved."
+msgstr ""
+
+#: src/Frontend/Pages.php:221
+msgid "Unsubscribe from everything"
+msgstr ""
+
+#: src/Frontend/Pages.php:222
+msgid "Newsletter preferences"
+msgstr ""
+
+#: src/Frontend/Pages.php:240
+msgid "This link no longer works"
+msgstr ""
+
+#: src/Frontend/Pages.php:240
+msgid "It may be old or incomplete. Please use the link from the newest email."
+msgstr ""
+
+#: src/Frontend/SignupForm.php:156
+#: src/Renderer.php:64
+msgid "Email address"
+msgstr ""
+
+#: src/Frontend/SignupForm.php:160
+msgid "What would you like to receive?"
+msgstr ""
+
+#: src/Frontend/SignupForm.php:173
+#: src/Subscribers.php:121
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Frontend/SignupForm.php:216
+msgid "Too many tries. Please wait an hour and try again."
+msgstr ""
+
+#: src/Frontend/SignupForm.php:219
+msgid "Please tick the box to agree."
+msgstr ""
+
+#: src/Frontend/Widget.php:23
+msgid "Newsletter signup (Freesletter)"
+msgstr ""
+
+#: src/Frontend/Widget.php:58
+msgid "Title"
+msgstr ""
+
+#: src/Importer.php:31
+msgid "The file could not be read."
+msgstr ""
+
+#: src/Importer.php:52
+msgid "The first row must have a column named \"email\"."
+msgstr ""
+
+#: src/Privacy.php:51
+msgid "If you join our newsletter, we store your email address, your name if you give it, your choice of lists, and a record of your consent (the text you agreed to, the time and, if enabled, your IP address). We may record whether you open our emails and which links you follow. You can unsubscribe through the link in every email."
+msgstr ""
+
+#: src/Privacy.php:52
+msgid "If you received a signup coupon, we keep a coded fingerprint of your address after erasure, only to prevent a second coupon."
+msgstr ""
+
+#: src/Privacy.php:77
+#: src/Renderer.php:39
+msgid "Coupon"
+msgstr ""
+
+#: src/Privacy.php:111
+#: src/Schema.php:200
+msgid "Newsletter"
+msgstr ""
+
+#: src/Queue.php:179
+msgid "Sending was interrupted. Not repeated, to avoid a double email."
+msgstr ""
+
+#. translators: 1: number of failures, 2: error message
+#: src/Queue.php:322
+#, php-format
+msgid "Paused after %1$d failures in a row. Last error: %2$s"
+msgstr ""
+
+#. translators: %s: campaign name
+#: src/Queue.php:327
+#, php-format
+msgid "Campaign \"%s\" was paused"
+msgstr ""
+
+#: src/Renderer.php:21
+msgid "Hi {first_name|there},"
+msgstr ""
+
+#: src/Renderer.php:24
+msgid "Announcement"
+msgstr ""
+
+#: src/Renderer.php:25
+msgid "Coloured header with a large headline."
+msgstr ""
+
+#: src/Renderer.php:26
+msgid "Write your news here."
+msgstr ""
+
+#: src/Renderer.php:26
+msgid "Read more"
+msgstr ""
+
+#: src/Renderer.php:29
+msgid "Digest"
+msgstr ""
+
+#: src/Renderer.php:30
+msgid "Your latest posts with pictures and summaries."
+msgstr ""
+
+#: src/Renderer.php:31
+msgid "Here is what we published recently."
+msgstr ""
+
+#: src/Renderer.php:34
+msgid "Product promo"
+msgstr ""
+
+#: src/Renderer.php:35
+msgid "Products from your WooCommerce shop."
+msgstr ""
+
+#: src/Renderer.php:36
+msgid "New in our shop:"
+msgstr ""
+
+#: src/Renderer.php:40
+msgid "A discount code in a highlighted box."
+msgstr ""
+
+#: src/Renderer.php:41
+msgid "Enjoy a discount on your next order."
+msgstr ""
+
+#: src/Renderer.php:41
+msgid "Shop now"
+msgstr ""
+
+#: src/Renderer.php:44
+msgid "Plain"
+msgstr ""
+
+#: src/Renderer.php:45
+msgid "Looks like a personal email."
+msgstr ""
+
+#: src/Renderer.php:46
+msgid "Write your message here."
+msgstr ""
+
+#: src/Renderer.php:49
+msgid "Custom HTML"
+msgstr ""
+
+#: src/Renderer.php:50
+msgid "Your own complete HTML. An unsubscribe link is added if you leave it out."
+msgstr ""
+
+#: src/Renderer.php:62
+msgid "First name, or the word after the line if unknown"
+msgstr ""
+
+#: src/Renderer.php:65
+msgid "Name of your site"
+msgstr ""
+
+#: src/Renderer.php:66
+msgid "Address of your site"
+msgstr ""
+
+#: src/Renderer.php:67
+msgid "Button"
+msgstr ""
+
+#: src/Renderer.php:68
+msgid "Latest posts"
+msgstr ""
+
+#: src/Renderer.php:69
+msgid "Unsubscribe link"
+msgstr ""
+
+#: src/Renderer.php:70
+msgid "Preferences link"
+msgstr ""
+
+#: src/Renderer.php:74
+msgid "Latest products"
+msgstr ""
+
+#: src/Renderer.php:75
+msgid "Chosen products, by ID"
+msgstr ""
+
+#: src/Renderer.php:76
+msgid "Coupon box: the code of this campaign, or the reader's signup coupon"
+msgstr ""
+
+#: src/Renderer.php:77
+msgid "Only the coupon code"
+msgstr ""
+
+#: src/Renderer.php:369
+#: src/SystemEmails.php:42
+msgid "Change my preferences"
+msgstr ""
+
+#: src/Settings.php:35
+msgid "Join our newsletter"
+msgstr ""
+
+#: src/Settings.php:36
+msgid "Subscribe"
+msgstr ""
+
+#: src/Settings.php:38
+msgid "I agree to receive the newsletter by email. I can unsubscribe at any time."
+msgstr ""
+
+#: src/Settings.php:39
+msgid "Thanks! Please check your inbox and confirm your email address."
+msgstr ""
+
+#: src/Settings.php:44
+msgid "Send me news and offers by email. I can unsubscribe at any time."
+msgstr ""
+
+#: src/Settings.php:47
+msgid "Please confirm your subscription"
+msgstr ""
+
+#: src/Settings.php:48
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"Please confirm that you want to receive the newsletter from {site_name}.\n"
+"\n"
+"If you did not ask for this, you can ignore this email."
+msgstr ""
+
+#: src/Settings.php:49
+msgid "Confirm my subscription"
+msgstr ""
+
+#: src/Settings.php:51
+msgid "Welcome to {site_name}"
+msgstr ""
+
+#: src/Settings.php:52
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"Thanks for confirming. You are now on our list."
+msgstr ""
+
+#: src/Settings.php:54
+msgid "You have been unsubscribed"
+msgstr ""
+
+#: src/Settings.php:55
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"You will not receive any more newsletters from {site_name}."
+msgstr ""
+
+#: src/Settings.php:68
+msgid "Here is your thank-you coupon:"
+msgstr ""
+
+#: src/Subscribers.php:26
+msgid "Pending"
+msgstr ""
+
+#: src/Subscribers.php:27
+msgid "Confirmed"
+msgstr ""
+
+#: src/Subscribers.php:29
+msgid "Bounced"
+msgstr ""
+
+#: src/Subscribers.php:295
+msgid "This email address is already on the list."
+msgstr ""
+
+#: src/Subscribers.php:301
+msgid "To mark someone as confirmed, say how they gave consent. Otherwise choose \"Pending\" and send them a confirmation email."
+msgstr ""
+
+#: src/SystemEmails.php:40
+msgid "You are already subscribed"
+msgstr ""
+
+#: src/SystemEmails.php:41
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"This address already receives the newsletter from {site_name}, so there is nothing to do. You can change what you receive at any time."
+msgstr ""
+
+#: src/Updater.php:68
+msgid "Could not reach GitHub. Please try again later."
+msgstr ""
+
+#: blocks/signup/editor.js:21
+msgid "Form"
+msgstr ""
+
+#: blocks/signup/editor.js:23
+msgid "Heading"
+msgstr ""
+
+#: blocks/signup/editor.js:24
+msgid "Leave empty to use the heading from the settings."
+msgstr ""
+
+#: blocks/signup/editor.js:46
+msgid "Let visitors choose"
+msgstr ""
+
+#: blocks/signup/editor.js:47
+msgid "Visitors only see public lists."
+msgstr ""
+
+#: blocks/signup/block.json
+msgctxt "block title"
+msgid "Newsletter signup"
+msgstr ""
+
+#: blocks/signup/block.json
+msgctxt "block description"
+msgid "A form to join your newsletter."
+msgstr ""
+
+#: blocks/signup/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr ""
+
+#: blocks/signup/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: blocks/signup/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr ""

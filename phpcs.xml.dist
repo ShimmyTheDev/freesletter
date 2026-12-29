@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<ruleset name="Freesletter">
+	<file>.</file>
+	<exclude-pattern>/vendor/*</exclude-pattern>
+	<exclude-pattern>/tests/*</exclude-pattern>
+	<exclude-pattern>/dist/*</exclude-pattern>
+	<exclude-pattern>/languages/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg name="basepath" value="."/>
+	<arg value="ps"/>
+	<config name="minimum_wp_version" value="6.5"/>
+	<config name="testVersion" value="8.1-"/>
+	<rule ref="WordPress">
+		<!-- Classes are loaded by name, so files are named after them. -->
+		<exclude name="WordPress.Files.FileName"/>
+		<!-- The plugin keeps its data in its own tables. -->
+		<exclude name="WordPress.DB.DirectDatabaseQuery"/>
+		<exclude name="Universal.Operators.DisallowShortTernary"/>
+	</rule>
+	<rule ref="PHPCompatibilityWP"/>
+	<rule ref="WordPress.WP.I18n"><properties><property name="text_domain" type="array"><element value="freesletter"/></property></properties></rule>
+	<rule ref="WordPress.WP.Capabilities"><properties><property name="custom_capabilities" type="array"><element value="freesletter_manage"/></property></properties></rule>
+	<rule ref="WordPress.Security.EscapeOutput"><properties><property name="customAutoEscapedFunctions" type="array"><element value="checked"/></property></properties></rule>
+</ruleset>

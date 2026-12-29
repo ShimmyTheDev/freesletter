@@ -1,0 +1,1771 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Freesletter\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28T16:50:55+00:00\n"
+"PO-Revision-Date: 2026-12-28T16:50:55+00:00\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Domain: freesletter\n"
+
+#. Plugin Name of the plugin
+#: freesletter.php
+#: src/Privacy.php:25
+#: src/Privacy.php:35
+msgid "Freesletter"
+msgstr "Freesletter"
+
+#. Plugin URI of the plugin
+#: freesletter.php
+msgid "https://github.com/ShimmyTheDev/freesletter"
+msgstr "https://github.com/ShimmyTheDev/freesletter"
+
+#. Description of the plugin
+#: freesletter.php
+msgid "A free WordPress and WooCommerce newsletter: lists, double opt-in, campaigns, coupons and analytics, sent from your own site."
+msgstr "Darmowy newsletter dla WordPressa i WooCommerce: listy, podwójne potwierdzenie zapisu, kampanie, kupony i statystyki, wysyłane z Twojej własnej strony."
+
+#. Author of the plugin
+#: freesletter.php
+msgid "ShimmyTheDev"
+msgstr "ShimmyTheDev"
+
+#. Author URI of the plugin
+#: freesletter.php
+msgid "https://github.com/ShimmyTheDev"
+msgstr "https://github.com/ShimmyTheDev"
+
+#: src/Admin/Admin.php:38
+msgid "Overview"
+msgstr "Przegląd"
+
+#: src/Admin/Admin.php:39
+#: src/Admin/CampaignsPage.php:68
+msgid "Campaigns"
+msgstr "Kampanie"
+
+#: src/Admin/Admin.php:40
+#: src/Admin/SubscribersPage.php:92
+msgid "Subscribers"
+msgstr "Subskrybenci"
+
+#: src/Admin/Admin.php:42
+#: src/Admin/ListsPage.php:32
+#: src/Admin/SubscribersPage.php:129
+#: src/Admin/SubscribersTable.php:46
+#: src/Privacy.php:75
+#: blocks/signup/editor.js:36
+msgid "Lists"
+msgstr "Listy"
+
+#: src/Admin/Admin.php:43
+#: src/Admin/ImportPage.php:28
+#: src/Admin/SubscribersPage.php:94
+msgid "Import and export"
+msgstr "Import i eksport"
+
+#: src/Admin/Admin.php:44
+#: src/Admin/Admin.php:198
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: src/Admin/Admin.php:64
+msgid "Copied"
+msgstr "Skopiowano"
+
+#: src/Admin/Admin.php:65
+msgid "Replace the current content with the starting text of this template?"
+msgstr "Zastąpić obecną treść tekstem początkowym tego szablonu?"
+
+#: src/Admin/Admin.php:138
+msgid "You are not allowed to do this."
+msgstr "Nie masz uprawnień do tej czynności."
+
+#: src/Admin/Admin.php:169
+msgid "Open campaigns"
+msgstr "Otwórz kampanie"
+
+#: src/Admin/Admin.php:170
+msgid "Dismiss"
+msgstr "Ukryj"
+
+#: src/Admin/CampaignsPage.php:36
+#: src/Admin/CampaignsPage.php:448
+msgid "This campaign does not exist."
+msgstr "Ta kampania nie istnieje."
+
+#: src/Admin/CampaignsPage.php:69
+#: src/Admin/CampaignsPage.php:129
+#: src/Admin/DashboardPage.php:49
+msgid "New campaign"
+msgstr "Nowa kampania"
+
+#: src/Admin/CampaignsPage.php:84
+msgid "No campaigns yet. Create one to send your first newsletter."
+msgstr "Nie ma jeszcze kampanii. Utwórz pierwszą, aby wysłać newsletter."
+
+#: src/Admin/CampaignsPage.php:90
+msgid "Campaign"
+msgstr "Kampania"
+
+#: src/Admin/CampaignsPage.php:90
+#: src/Admin/ImportPage.php:47
+#: src/Admin/SubscribersPage.php:125
+#: src/Admin/SubscribersTable.php:45
+#: src/Privacy.php:74
+msgid "Status"
+msgstr "Status"
+
+#: src/Admin/CampaignsPage.php:90
+#: src/Admin/CampaignsPage.php:276
+#: src/Campaigns.php:26
+msgid "Sent"
+msgstr "Wysłano"
+
+#: src/Admin/CampaignsPage.php:91
+#: src/Admin/CampaignsPage.php:280
+msgid "Opened (approx.)"
+msgstr "Otwarcia (ok.)"
+
+#: src/Admin/CampaignsPage.php:91
+#: src/Admin/CampaignsPage.php:281
+msgid "Clicked"
+msgstr "Kliknięcia"
+
+#: src/Admin/CampaignsPage.php:91
+msgid "Revenue"
+msgstr "Przychód"
+
+#: src/Admin/CampaignsPage.php:91
+#: src/Admin/ListsPage.php:33
+msgid "Actions"
+msgstr "Działania"
+
+#: src/Admin/CampaignsPage.php:105
+#: src/Admin/CampaignsPage.php:311
+msgid "Duplicate"
+msgstr "Powiel"
+
+#: src/Admin/CampaignsPage.php:108
+#: src/Admin/ListsPage.php:38
+#: src/Admin/SubscribersPage.php:139
+#: src/Admin/SubscribersTable.php:71
+msgid "Delete"
+msgstr "Usuń"
+
+#: src/Admin/CampaignsPage.php:108
+msgid "Delete this campaign and its results? This cannot be undone."
+msgstr "Usunąć tę kampanię i jej wyniki? Tego nie można cofnąć."
+
+#: src/Admin/CampaignsPage.php:129
+msgid "Edit campaign"
+msgstr "Edytuj kampanię"
+
+#: src/Admin/CampaignsPage.php:134
+msgid "Subject"
+msgstr "Temat"
+
+#: src/Admin/CampaignsPage.php:136
+msgid "Preview text"
+msgstr "Tekst podglądu"
+
+#: src/Admin/CampaignsPage.php:138
+msgid "Shown after the subject in most inboxes."
+msgstr "Widoczny za tematem w większości skrzynek."
+
+#: src/Admin/CampaignsPage.php:139
+msgid "Internal name"
+msgstr "Nazwa wewnętrzna"
+
+#: src/Admin/CampaignsPage.php:141
+msgid "Only you see this. Empty: the subject is used."
+msgstr "Widzisz ją tylko Ty. Puste pole: użyty zostanie temat."
+
+#: src/Admin/CampaignsPage.php:143
+#: src/Admin/CampaignsPage.php:144
+msgid "Template"
+msgstr "Szablon"
+
+#: src/Admin/CampaignsPage.php:154
+msgid "Content"
+msgstr "Treść"
+
+#: src/Admin/CampaignsPage.php:167
+msgid "HTML"
+msgstr "HTML"
+
+#: src/Admin/CampaignsPage.php:169
+msgid "Merge tags you can use"
+msgstr "Znaczniki, których możesz użyć"
+
+#: src/Admin/CampaignsPage.php:179
+msgid "Send"
+msgstr "Wysyłka"
+
+#: src/Admin/CampaignsPage.php:180
+msgid "Save draft"
+msgstr "Zapisz szkic"
+
+#: src/Admin/CampaignsPage.php:182
+msgid "Send a test to"
+msgstr "Wyślij test na adres"
+
+#: src/Admin/CampaignsPage.php:184
+msgid "Save and send test"
+msgstr "Zapisz i wyślij test"
+
+#: src/Admin/CampaignsPage.php:186
+msgid "Send later at"
+msgstr "Wyślij później o"
+
+#: src/Admin/CampaignsPage.php:189
+msgid "Schedule"
+msgstr "Zaplanuj"
+
+#: src/Admin/CampaignsPage.php:190
+msgid "Send this campaign now to everyone in the audience?"
+msgstr "Wysłać teraz tę kampanię do wszystkich wybranych odbiorców?"
+
+#: src/Admin/CampaignsPage.php:190
+msgid "Send now"
+msgstr "Wyślij teraz"
+
+#: src/Admin/CampaignsPage.php:192
+msgid "Your postal address is empty. Many countries require it in marketing email. Add it in the settings."
+msgstr "Brakuje Twojego adresu pocztowego. Wiele krajów wymaga go w wiadomościach marketingowych. Dodaj go w ustawieniach."
+
+#: src/Admin/CampaignsPage.php:196
+msgid "Audience"
+msgstr "Odbiorcy"
+
+#: src/Admin/CampaignsPage.php:197
+msgid "confirmed subscribers match"
+msgstr "potwierdzonych subskrybentów pasuje"
+
+#: src/Admin/CampaignsPage.php:198
+msgid "Lists (none ticked: all)"
+msgstr "Listy (brak zaznaczenia: wszystkie)"
+
+#: src/Admin/CampaignsPage.php:199
+msgid "Signed up from"
+msgstr "Zapis od"
+
+#: src/Admin/CampaignsPage.php:200
+msgid "Signed up until"
+msgstr "Zapis do"
+
+#: src/Admin/CampaignsPage.php:201
+#: src/Admin/CampaignsPage.php:322
+msgid "Clicks"
+msgstr "Kliknięcia"
+
+#: src/Admin/CampaignsPage.php:208
+#: src/Admin/CampaignsPage.php:224
+msgid "Any"
+msgstr "Dowolnie"
+
+#: src/Admin/CampaignsPage.php:209
+msgid "Clicked a link"
+msgstr "Kliknięto link"
+
+#: src/Admin/CampaignsPage.php:210
+msgid "Did not click a link"
+msgstr "Nie kliknięto linku"
+
+#: src/Admin/CampaignsPage.php:215
+msgid "Look back this many days (0: ever)"
+msgstr "Ile dni wstecz sprawdzać (0: od początku)"
+
+#: src/Admin/CampaignsPage.php:217
+#: src/Admin/CampaignsPage.php:283
+msgid "Orders"
+msgstr "Zamówienia"
+
+#: src/Admin/CampaignsPage.php:225
+msgid "Has ordered"
+msgstr "Ma zamówienia"
+
+#: src/Admin/CampaignsPage.php:226
+msgid "Has never ordered"
+msgstr "Nigdy nie zamawiał(a)"
+
+#: src/Admin/CampaignsPage.php:227
+msgid "Has ordered, but not lately"
+msgstr "Zamawiał(a), ale nie ostatnio"
+
+#: src/Admin/CampaignsPage.php:232
+msgid "\"Not lately\": days without an order"
+msgstr "„Nie ostatnio”: liczba dni bez zamówienia"
+
+#: src/Admin/CampaignsPage.php:233
+msgid "Bought one of these products (IDs)"
+msgstr "Kupiono jeden z tych produktów (ID)"
+
+#: src/Admin/CampaignsPage.php:236
+msgid "WooCommerce Analytics is switched off, so order rules may use old data."
+msgstr "Statystyki WooCommerce są wyłączone, więc reguły zamówień mogą używać starych danych."
+
+#: src/Admin/CampaignsPage.php:238
+msgid "Coupon code for {coupon}"
+msgstr "Kod kuponu dla {coupon}"
+
+#: src/Admin/CampaignsPage.php:240
+msgid "A code you created in WooCommerce. Empty: each reader sees their own signup coupon, if they have one."
+msgstr "Kod utworzony w WooCommerce. Puste pole: każdy widzi własny kupon za zapis, jeśli go ma."
+
+#: src/Admin/CampaignsPage.php:276
+msgid "in audience"
+msgstr "w grupie odbiorców"
+
+#: src/Admin/CampaignsPage.php:277
+msgid "Waiting"
+msgstr "Oczekuje"
+
+#: src/Admin/CampaignsPage.php:278
+msgid "Failed"
+msgstr "Nieudane"
+
+#: src/Admin/CampaignsPage.php:279
+msgid "Skipped"
+msgstr "Pominięto"
+
+#: src/Admin/CampaignsPage.php:279
+msgid "left before sending"
+msgstr "wypisani przed wysyłką"
+
+#: src/Admin/CampaignsPage.php:282
+#: src/Subscribers.php:28
+msgid "Unsubscribed"
+msgstr "Wypisani"
+
+#: src/Admin/CampaignsPage.php:181
+#: src/Admin/CampaignsPage.php:296
+msgid "Preview"
+msgstr "Podgląd"
+
+#: src/Admin/CampaignsPage.php:299
+msgid "Back to draft"
+msgstr "Wróć do szkicu"
+
+#: src/Admin/CampaignsPage.php:302
+msgid "Pause"
+msgstr "Wstrzymaj"
+
+#: src/Admin/CampaignsPage.php:305
+msgid "Resume"
+msgstr "Wznów"
+
+#: src/Admin/CampaignsPage.php:306
+msgid "Cancel the rest"
+msgstr "Anuluj resztę"
+
+#: src/Admin/CampaignsPage.php:306
+msgid "Stop for good? Everyone still waiting will not receive it."
+msgstr "Zatrzymać na stałe? Osoby, które jeszcze czekają, nie dostaną wiadomości."
+
+#: src/Admin/CampaignsPage.php:309
+msgid "Try failed again"
+msgstr "Ponów nieudane"
+
+#: src/Admin/CampaignsPage.php:319
+msgid "Opens are approximate: Apple Mail loads images for everyone, and other apps block them. Clicks are more reliable."
+msgstr "Liczba otwarć jest przybliżona: Apple Mail wczytuje obrazy za wszystkich, a inne programy je blokują. Kliknięcia są pewniejsze."
+
+#: src/Admin/CampaignsPage.php:321
+msgid "Links"
+msgstr "Linki"
+
+#: src/Admin/CampaignsPage.php:322
+#: src/Privacy.php:99
+msgid "Link"
+msgstr "Link"
+
+#: src/Admin/CampaignsPage.php:322
+msgid "People"
+msgstr "Osoby"
+
+#: src/Admin/CampaignsPage.php:329
+msgid "Problems"
+msgstr "Problemy"
+
+#: src/Admin/CampaignsPage.php:330
+#: src/Admin/SubscribersPage.php:122
+#: src/Admin/SubscribersTable.php:43
+#: src/Privacy.php:71
+msgid "Email"
+msgstr "E-mail"
+
+#: src/Admin/CampaignsPage.php:330
+msgid "Reason"
+msgstr "Powód"
+
+#: src/Admin/CampaignsPage.php:332
+msgid "(deleted)"
+msgstr "(usunięto)"
+
+#: src/Admin/CampaignsPage.php:401
+msgid "This campaign can no longer be edited."
+msgstr "Tej kampanii nie można już edytować."
+
+#: src/Admin/CampaignsPage.php:409
+#: src/Subscribers.php:114
+#: src/Subscribers.php:291
+msgid "Please enter a valid email address."
+msgstr "Podaj prawidłowy adres e-mail."
+
+#: src/Admin/CampaignsPage.php:412
+msgid "Test sent."
+msgstr "Test wysłany."
+
+#. translators: %s: error message
+#: src/Admin/CampaignsPage.php:415
+#: src/Admin/SettingsPage.php:282
+#, php-format
+msgid "The test could not be sent: %s"
+msgstr "Nie udało się wysłać testu: %s"
+
+#: src/Admin/CampaignsPage.php:419
+msgid "Please add a subject and content first."
+msgstr "Najpierw dodaj temat i treść."
+
+#: src/Admin/CampaignsPage.php:425
+msgid "Please choose a time in the future."
+msgstr "Wybierz godzinę w przyszłości."
+
+#: src/Admin/CampaignsPage.php:428
+msgid "Campaign scheduled."
+msgstr "Kampania zaplanowana."
+
+#: src/Admin/CampaignsPage.php:432
+msgid "Nobody matches this audience."
+msgstr "Nikt nie pasuje do tych warunków."
+
+#: src/Admin/CampaignsPage.php:435
+msgid "Sending has started."
+msgstr "Wysyłka rozpoczęta."
+
+#: src/Admin/CampaignsPage.php:435
+msgid "Sending could not start. Please try again."
+msgstr "Nie udało się rozpocząć wysyłki. Spróbuj ponownie."
+
+#: src/Admin/CampaignsPage.php:437
+msgid "Draft saved."
+msgstr "Szkic zapisany."
+
+#: src/Admin/CampaignsPage.php:475
+msgid "Campaign paused."
+msgstr "Kampania wstrzymana."
+
+#: src/Admin/CampaignsPage.php:485
+msgid "Sending continues."
+msgstr "Wysyłka trwa dalej."
+
+#: src/Admin/CampaignsPage.php:495
+msgid "Campaign cancelled."
+msgstr "Kampania anulowana."
+
+#: src/Admin/CampaignsPage.php:517
+msgid "Failed messages will be tried again."
+msgstr "Nieudane wiadomości zostaną wysłane ponownie."
+
+#: src/Admin/CampaignsPage.php:517
+msgid "Nothing to try again. Interrupted messages are never repeated."
+msgstr "Nie ma czego ponawiać. Przerwane wiadomości nigdy nie są powtarzane."
+
+#: src/Admin/CampaignsPage.php:528
+msgid "Campaign copied."
+msgstr "Kampania skopiowana."
+
+#: src/Admin/CampaignsPage.php:541
+msgid "Campaign deleted."
+msgstr "Kampania usunięta."
+
+#: src/Admin/DashboardPage.php:35
+#: src/Admin/ListsPage.php:33
+msgid "Confirmed subscribers"
+msgstr "Potwierdzeni subskrybenci"
+
+#: src/Admin/DashboardPage.php:36
+msgid "Waiting for confirmation"
+msgstr "Czekają na potwierdzenie"
+
+#: src/Admin/DashboardPage.php:37
+msgid "Joined in 30 days"
+msgstr "Zapisani w ciągu 30 dni"
+
+#: src/Admin/DashboardPage.php:38
+msgid "Left in 30 days"
+msgstr "Wypisani w ciągu 30 dni"
+
+#: src/Admin/DashboardPage.php:39
+msgid "Emails left this hour"
+msgstr "Pozostało wiadomości w tej godzinie"
+
+#: src/Admin/DashboardPage.php:39
+msgid "No limit"
+msgstr "Bez limitu"
+
+#: src/Admin/DashboardPage.php:43
+msgid "Signup coupons used"
+msgstr "Wykorzystane kupony za zapis"
+
+#: src/Admin/DashboardPage.php:44
+msgid "Orders with those coupons"
+msgstr "Zamówienia z tymi kuponami"
+
+#: src/Admin/DashboardPage.php:48
+msgid "Newsletter overview"
+msgstr "Przegląd newslettera"
+
+#: src/Admin/DashboardPage.php:57
+msgid "List growth, last 30 days"
+msgstr "Zmiany na listach, ostatnie 30 dni"
+
+#: src/Admin/DashboardPage.php:61
+msgid "Latest campaigns"
+msgstr "Ostatnie kampanie"
+
+#: src/Admin/DashboardPage.php:65
+msgid "Add the signup form to your site"
+msgstr "Dodaj formularz zapisu do strony"
+
+#: src/Admin/DashboardPage.php:66
+msgid "Use the \"Newsletter signup\" block, the widget with the same name, or this shortcode:"
+msgstr "Użyj bloku „Zapis do newslettera”, widżetu o tej samej nazwie albo tego krótkiego kodu:"
+
+#: src/Admin/DashboardPage.php:67
+msgid "With options:"
+msgstr "Z opcjami:"
+
+#: src/Admin/DashboardPage.php:92
+#: src/Admin/DashboardPage.php:127
+msgid "Joined"
+msgstr "Zapisani"
+
+#: src/Admin/DashboardPage.php:92
+#: src/Admin/DashboardPage.php:127
+msgid "Left"
+msgstr "Wypisani"
+
+#: src/Admin/DashboardPage.php:94
+msgid "Subscribers who joined and left per day. The same numbers are in the table below."
+msgstr "Liczba osób zapisanych i wypisanych każdego dnia. Te same liczby są w tabeli poniżej."
+
+#. translators: 1: day, 2: number who joined, 3: number who left
+#: src/Admin/DashboardPage.php:106
+#, php-format
+msgid "%1$s: %2$s joined, %3$s left"
+msgstr "%1$s: zapisani %2$s, wypisani %3$s"
+
+#: src/Admin/DashboardPage.php:126
+msgid "Show as a table"
+msgstr "Pokaż jako tabelę"
+
+#: src/Admin/DashboardPage.php:127
+msgid "Day"
+msgstr "Dzień"
+
+#: src/Admin/ImportPage.php:30
+msgid "Import subscribers"
+msgstr "Importuj subskrybentów"
+
+#: src/Admin/ImportPage.php:32
+msgid "CSV file"
+msgstr "Plik CSV"
+
+#: src/Admin/ImportPage.php:33
+msgid "The first row needs a column named \"email\". \"first_name\" and \"last_name\" are optional."
+msgstr "Pierwszy wiersz musi mieć kolumnę „email”. Kolumny „first_name” (imię) i „last_name” (nazwisko) są opcjonalne."
+
+#: src/Admin/ImportPage.php:34
+msgid "Add to lists"
+msgstr "Dodaj do list"
+
+#: src/Admin/ImportPage.php:35
+msgid "Did these people agree to receive your newsletter?"
+msgstr "Czy te osoby zgodziły się na otrzymywanie newslettera?"
+
+#: src/Admin/ImportPage.php:36
+msgid "Not sure: ask each of them to confirm by email first"
+msgstr "Nie wiem: najpierw poproś każdą o potwierdzenie e-mailem"
+
+#: src/Admin/ImportPage.php:37
+msgid "Yes, and I can say how:"
+msgstr "Tak, i mogę podać, w jaki sposób:"
+
+#: src/Admin/ImportPage.php:38
+#: src/Admin/SubscribersPage.php:127
+msgid "How they gave consent"
+msgstr "Sposób wyrażenia zgody"
+
+#: src/Admin/ImportPage.php:39
+msgid "e.g. signed up in our previous newsletter tool"
+msgstr "np. zapis w poprzednim narzędziu do newslettera"
+
+#: src/Admin/ImportPage.php:41
+msgid "People who unsubscribed or bounced are never brought back by an import."
+msgstr "Import nigdy nie przywraca osób wypisanych ani adresów odrzuconych."
+
+#: src/Admin/ImportPage.php:42
+msgid "Import"
+msgstr "Importuj"
+
+#: src/Admin/ImportPage.php:45
+msgid "Export subscribers"
+msgstr "Eksportuj subskrybentów"
+
+#: src/Admin/ImportPage.php:47
+#: src/Admin/SubscribersTable.php:88
+msgid "All"
+msgstr "Wszystkie"
+
+#: src/Admin/ImportPage.php:48
+msgid "List"
+msgstr "Lista"
+
+#: src/Admin/ImportPage.php:48
+#: src/Admin/SubscribersTable.php:114
+msgid "All lists"
+msgstr "Wszystkie listy"
+
+#: src/Admin/ImportPage.php:49
+msgid "Download CSV"
+msgstr "Pobierz CSV"
+
+#: src/Admin/ImportPage.php:62
+msgid "Please say how these people gave consent."
+msgstr "Podaj, w jaki sposób te osoby wyraziły zgodę."
+
+#: src/Admin/ImportPage.php:67
+msgid "Please choose a file."
+msgstr "Wybierz plik."
+
+#. translators: 1: added, 2: updated, 3: skipped, 4: invalid
+#: src/Admin/ImportPage.php:80
+#, php-format
+msgid "Import finished. Added: %1$d. Added to more lists: %2$d. Skipped: %3$d. Invalid: %4$d."
+msgstr "Import zakończony. Dodano: %1$d. Dodano do kolejnych list: %2$d. Pominięto: %3$d. Nieprawidłowe: %4$d."
+
+#: src/Admin/ListsPage.php:33
+#: src/Admin/ListsPage.php:44
+#: src/Admin/SubscribersTable.php:44
+msgid "Name"
+msgstr "Nazwa"
+
+#: src/Admin/ListsPage.php:33
+msgid "Visible to visitors"
+msgstr "Widoczna dla odwiedzających"
+
+#: src/Admin/ListsPage.php:37
+msgid "Yes"
+msgstr "Tak"
+
+#: src/Admin/ListsPage.php:37
+msgid "No"
+msgstr "Nie"
+
+#: src/Admin/ListsPage.php:38
+msgid "Delete this list? Its subscribers are kept."
+msgstr "Usunąć tę listę? Jej subskrybenci pozostaną."
+
+#: src/Admin/ListsPage.php:42
+msgid "Edit list"
+msgstr "Edytuj listę"
+
+#: src/Admin/ListsPage.php:42
+msgid "Add a list"
+msgstr "Dodaj listę"
+
+#: src/Admin/ListsPage.php:45
+#: blocks/signup/editor.js:29
+msgid "Description"
+msgstr "Opis"
+
+#: src/Admin/ListsPage.php:46
+msgid "Visitors can see and choose this list"
+msgstr "Odwiedzający widzą tę listę i mogą ją wybrać"
+
+#: src/Admin/ListsPage.php:47
+#: src/Admin/SubscribersPage.php:131
+#: src/Frontend/Pages.php:220
+msgid "Save"
+msgstr "Zapisz"
+
+#: src/Admin/ListsPage.php:61
+msgid "Please enter a name."
+msgstr "Podaj nazwę."
+
+#: src/Admin/ListsPage.php:64
+msgid "List saved."
+msgstr "Lista zapisana."
+
+#: src/Admin/ListsPage.php:74
+msgid "Keep at least one list."
+msgstr "Musi pozostać co najmniej jedna lista."
+
+#: src/Admin/ListsPage.php:77
+msgid "List deleted."
+msgstr "Lista usunięta."
+
+#: src/Admin/SettingsPage.php:28
+msgid "Default list"
+msgstr "Lista domyślna"
+
+#: src/Admin/SettingsPage.php:30
+msgid "You can use {first_name|there}, {site_name} and {email}."
+msgstr "Możesz użyć {first_name|there}, {site_name} i {email}. Słowo po kresce pojawia się, gdy imię jest nieznane."
+
+#: src/Admin/SettingsPage.php:33
+msgid "Sender and look"
+msgstr "Nadawca i wygląd"
+
+#: src/Admin/SettingsPage.php:35
+msgid "From name"
+msgstr "Nazwa nadawcy"
+
+#: src/Admin/SettingsPage.php:36
+msgid "From address"
+msgstr "Adres nadawcy"
+
+#: src/Admin/SettingsPage.php:36
+msgid "Use an address at your own domain, or many inboxes will treat your email as spam."
+msgstr "Użyj adresu we własnej domenie, inaczej wiele skrzynek uzna wiadomości za spam."
+
+#: src/Admin/SettingsPage.php:37
+msgid "Reply-to address"
+msgstr "Adres do odpowiedzi"
+
+#: src/Admin/SettingsPage.php:37
+msgid "Optional. Empty: replies go to the from address."
+msgstr "Opcjonalny. Puste pole: odpowiedzi trafią na adres nadawcy."
+
+#: src/Admin/SettingsPage.php:38
+msgid "Postal address"
+msgstr "Adres pocztowy"
+
+#: src/Admin/SettingsPage.php:38
+msgid "Shown in the footer. Many countries require it in marketing email."
+msgstr "Widoczny w stopce. Wiele krajów wymaga go w wiadomościach marketingowych."
+
+#: src/Admin/SettingsPage.php:39
+msgid "Logo"
+msgstr "Logo"
+
+#: src/Admin/SettingsPage.php:39
+msgid "Empty: the site name is shown."
+msgstr "Puste pole: widoczna będzie nazwa strony."
+
+#: src/Admin/SettingsPage.php:40
+msgid "Brand colour"
+msgstr "Kolor marki"
+
+#: src/Admin/SettingsPage.php:41
+msgid "Background colour"
+msgstr "Kolor tła"
+
+#: src/Admin/SettingsPage.php:45
+msgid "Signup"
+msgstr "Zapis"
+
+#: src/Admin/SettingsPage.php:47
+msgid "Confirm by email"
+msgstr "Potwierdzenie e-mailem"
+
+#: src/Admin/SettingsPage.php:47
+msgid "New subscribers must confirm their address. Strongly recommended: it proves consent and keeps out wrong addresses."
+msgstr "Nowi subskrybenci muszą potwierdzić swój adres. Zdecydowanie zalecane: to dowód zgody i ochrona przed błędnymi adresami."
+
+#: src/Admin/SettingsPage.php:48
+msgid "Form heading"
+msgstr "Nagłówek formularza"
+
+#: src/Admin/SettingsPage.php:49
+msgid "Form button"
+msgstr "Przycisk formularza"
+
+#: src/Admin/SettingsPage.php:50
+msgid "Ask for a name"
+msgstr "Pytaj o imię"
+
+#: src/Admin/SettingsPage.php:51
+msgid "Consent text"
+msgstr "Treść zgody"
+
+#: src/Admin/SettingsPage.php:51
+msgid "Shown next to the checkbox. The exact text is stored with each signup."
+msgstr "Widoczna obok pola wyboru. Dokładna treść jest zapisywana przy każdym zapisie."
+
+#: src/Admin/SettingsPage.php:52
+msgid "Message after signup"
+msgstr "Komunikat po zapisie"
+
+#: src/Admin/SettingsPage.php:53
+msgid "Signups per visitor per hour"
+msgstr "Liczba zapisów na osobę na godzinę"
+
+#: src/Admin/SettingsPage.php:54
+msgid "Checkbox at registration"
+msgstr "Pole wyboru przy rejestracji"
+
+#: src/Admin/SettingsPage.php:55
+msgid "Checkbox at WooCommerce checkout"
+msgstr "Pole wyboru przy zamówieniu WooCommerce"
+
+#: src/Admin/SettingsPage.php:56
+msgid "Text of those checkboxes"
+msgstr "Tekst przy tych polach"
+
+#: src/Admin/SettingsPage.php:57
+msgid "List for those signups"
+msgstr "Lista dla tych zapisów"
+
+#: src/Admin/SettingsPage.php:61
+msgid "Automatic emails"
+msgstr "Wiadomości automatyczne"
+
+#: src/Admin/SettingsPage.php:63
+msgid "Confirmation: subject"
+msgstr "Potwierdzenie: temat"
+
+#: src/Admin/SettingsPage.php:64
+msgid "Confirmation: text"
+msgstr "Potwierdzenie: treść"
+
+#: src/Admin/SettingsPage.php:65
+msgid "Confirmation: button"
+msgstr "Potwierdzenie: przycisk"
+
+#: src/Admin/SettingsPage.php:66
+msgid "Send a welcome email"
+msgstr "Wysyłaj wiadomość powitalną"
+
+#: src/Admin/SettingsPage.php:66
+msgid "If signup coupons are on, this email is always sent to people who receive one."
+msgstr "Jeśli kupony za zapis są włączone, osoby z kuponem zawsze dostają tę wiadomość."
+
+#: src/Admin/SettingsPage.php:67
+msgid "Welcome: subject"
+msgstr "Powitanie: temat"
+
+#: src/Admin/SettingsPage.php:68
+msgid "Welcome: text"
+msgstr "Powitanie: treść"
+
+#: src/Admin/SettingsPage.php:68
+msgid "{coupon} puts the coupon in the text; otherwise it follows below."
+msgstr "{coupon} wstawia kupon w treści; bez niego kupon pojawi się poniżej."
+
+#: src/Admin/SettingsPage.php:69
+msgid "Send a goodbye email"
+msgstr "Wysyłaj wiadomość pożegnalną"
+
+#: src/Admin/SettingsPage.php:70
+msgid "Goodbye: subject"
+msgstr "Pożegnanie: temat"
+
+#: src/Admin/SettingsPage.php:71
+msgid "Goodbye: text"
+msgstr "Pożegnanie: treść"
+
+#: src/Admin/SettingsPage.php:75
+msgid "Signup coupon"
+msgstr "Kupon za zapis"
+
+#: src/Admin/SettingsPage.php:77
+msgid "Give a coupon"
+msgstr "Dawaj kupon"
+
+#: src/Admin/SettingsPage.php:77
+msgid "Everyone who confirms gets their own code. It works once, only with their address, and each address gets one coupon ever."
+msgstr "Każda osoba po potwierdzeniu dostaje własny kod. Działa raz i tylko z jej adresem, a na jeden adres przypada zawsze tylko jeden kupon."
+
+#: src/Admin/SettingsPage.php:79
+msgid "Discount type"
+msgstr "Rodzaj zniżki"
+
+#: src/Admin/SettingsPage.php:83
+msgid "Percentage"
+msgstr "Procentowa"
+
+#: src/Admin/SettingsPage.php:84
+msgid "Fixed amount off the cart"
+msgstr "Stała kwota od koszyka"
+
+#: src/Admin/SettingsPage.php:85
+msgid "Fixed amount off each product"
+msgstr "Stała kwota od każdego produktu"
+
+#: src/Admin/SettingsPage.php:88
+msgid "Amount"
+msgstr "Wartość"
+
+#: src/Admin/SettingsPage.php:89
+msgid "Also free shipping"
+msgstr "Także darmowa dostawa"
+
+#: src/Admin/SettingsPage.php:89
+msgid "Needs a free shipping method in WooCommerce that asks for a coupon."
+msgstr "Wymaga w WooCommerce metody darmowej dostawy, która prosi o kupon."
+
+#: src/Admin/SettingsPage.php:90
+msgid "Valid for days"
+msgstr "Ważny przez (dni)"
+
+#: src/Admin/SettingsPage.php:90
+msgid "0: no end date."
+msgstr "0: bez daty końcowej."
+
+#: src/Admin/SettingsPage.php:91
+msgid "Minimum spend"
+msgstr "Minimalna wartość zamówienia"
+
+#: src/Admin/SettingsPage.php:91
+msgid "0: none."
+msgstr "0: brak."
+
+#: src/Admin/SettingsPage.php:92
+msgid "Not with other coupons"
+msgstr "Nie łączy się z innymi kuponami"
+
+#: src/Admin/SettingsPage.php:93
+msgid "Not for sale items"
+msgstr "Nie dotyczy produktów z promocji"
+
+#: src/Admin/SettingsPage.php:94
+msgid "Excluded product IDs"
+msgstr "Wykluczone ID produktów"
+
+#: src/Admin/SettingsPage.php:94
+#: src/Admin/SettingsPage.php:95
+msgid "Separated by commas."
+msgstr "Oddzielone przecinkami."
+
+#: src/Admin/SettingsPage.php:95
+msgid "Excluded category IDs"
+msgstr "Wykluczone ID kategorii"
+
+#: src/Admin/SettingsPage.php:96
+msgid "Code starts with"
+msgstr "Początek kodu"
+
+#: src/Admin/SettingsPage.php:97
+msgid "Text above the coupon"
+msgstr "Tekst nad kuponem"
+
+#: src/Admin/SettingsPage.php:101
+#: src/Campaigns.php:24
+msgid "Sending"
+msgstr "Wysyłanie"
+
+#: src/Admin/SettingsPage.php:103
+msgid "Emails per hour"
+msgstr "Wiadomości na godzinę"
+
+#: src/Admin/SettingsPage.php:103
+msgid "Ask your host for their limit and stay below it, as your site sends other email too. 0: no limit."
+msgstr "Zapytaj swój hosting o limit i ustaw niższą liczbę, bo strona wysyła też inne wiadomości. 0: bez limitu."
+
+#: src/Admin/SettingsPage.php:104
+msgid "Emails per batch"
+msgstr "Wiadomości w jednej partii"
+
+#: src/Admin/SettingsPage.php:105
+msgid "Tries per email"
+msgstr "Liczba prób na wiadomość"
+
+#: src/Admin/SettingsPage.php:106
+msgid "Pause after failures in a row"
+msgstr "Wstrzymaj po tylu błędach z rzędu"
+
+#: src/Admin/SettingsPage.php:106
+msgid "Protects your list when the mail server has a problem."
+msgstr "Chroni Twoją listę, gdy serwer poczty ma problem."
+
+#: src/Admin/SettingsPage.php:107
+msgid "Send alerts to"
+msgstr "Wysyłaj ostrzeżenia na adres"
+
+#: src/Admin/SettingsPage.php:111
+msgid "Tracking and data"
+msgstr "Śledzenie i dane"
+
+#: src/Admin/SettingsPage.php:113
+msgid "Track opens"
+msgstr "Śledź otwarcia"
+
+#: src/Admin/SettingsPage.php:114
+msgid "Track clicks"
+msgstr "Śledź kliknięcia"
+
+#: src/Admin/SettingsPage.php:114
+msgid "Needed for click rules in audiences and for revenue."
+msgstr "Potrzebne do reguł kliknięć i do obliczania przychodu."
+
+#: src/Admin/SettingsPage.php:115
+msgid "Count orders for days after a click"
+msgstr "Licz zamówienia przez tyle dni po kliknięciu"
+
+#: src/Admin/SettingsPage.php:116
+msgid "Store IP addresses in the consent record"
+msgstr "Zapisuj adresy IP w rejestrze zgód"
+
+#: src/Admin/SettingsPage.php:117
+msgid "Remove IP addresses after days"
+msgstr "Usuwaj adresy IP po (dni)"
+
+#: src/Admin/SettingsPage.php:117
+#: src/Admin/SettingsPage.php:118
+msgid "0: keep."
+msgstr "0: zachowaj."
+
+#: src/Admin/SettingsPage.php:118
+msgid "Delete unconfirmed signups after days"
+msgstr "Usuwaj niepotwierdzone zapisy po (dni)"
+
+#: src/Admin/SettingsPage.php:119
+msgid "Delete opens and clicks after days"
+msgstr "Usuwaj otwarcia i kliknięcia po (dni)"
+
+#: src/Admin/SettingsPage.php:119
+msgid "0: keep. Older campaign reports lose these numbers."
+msgstr "0: zachowaj. Starsze raporty stracą te liczby."
+
+#: src/Admin/SettingsPage.php:120
+msgid "Who may manage the newsletter"
+msgstr "Kto może zarządzać newsletterem"
+
+#: src/Admin/SettingsPage.php:120
+msgid "Administrators always can. Only they can change settings."
+msgstr "Administratorzy zawsze mogą. Tylko oni zmieniają ustawienia."
+
+#: src/Admin/SettingsPage.php:121
+msgid "Delete all data when the plugin is deleted"
+msgstr "Usuń wszystkie dane przy usuwaniu wtyczki"
+
+#: src/Admin/SettingsPage.php:124
+msgid "Help"
+msgstr "Pomoc"
+
+#: src/Admin/SettingsPage.php:138
+msgid "Newsletter settings"
+msgstr "Ustawienia newslettera"
+
+#: src/Admin/SettingsPage.php:151
+msgid "Coupons need WooCommerce, which is not active."
+msgstr "Kupony wymagają WooCommerce, które nie jest włączone."
+
+#: src/Admin/SettingsPage.php:164
+msgid "Save settings"
+msgstr "Zapisz ustawienia"
+
+#: src/Admin/SettingsPage.php:168
+msgid "Test your setup"
+msgstr "Sprawdź konfigurację"
+
+#: src/Admin/SettingsPage.php:170
+msgid "Send a test email to"
+msgstr "Wyślij wiadomość testową na adres"
+
+#: src/Admin/SettingsPage.php:170
+msgid "Send test"
+msgstr "Wyślij test"
+
+#: src/Admin/SettingsPage.php:211
+msgid "Choose image"
+msgstr "Wybierz obraz"
+
+#: src/Admin/SettingsPage.php:236
+msgid "Getting into the inbox"
+msgstr "Jak trafiać do skrzynki odbiorczej"
+
+#: src/Admin/SettingsPage.php:238
+msgid "Send from an address at your own domain."
+msgstr "Wysyłaj z adresu we własnej domenie."
+
+#: src/Admin/SettingsPage.php:239
+msgid "Ask your host or domain provider to set up SPF, DKIM and DMARC records. Gmail and Yahoo expect them."
+msgstr "Poproś hosting lub dostawcę domeny o ustawienie rekordów SPF, DKIM i DMARC. Gmail i Yahoo ich oczekują."
+
+#: src/Admin/SettingsPage.php:240
+msgid "If email still goes missing, connect a mail service with an SMTP plugin. Freesletter uses it automatically."
+msgstr "Jeśli wiadomości nadal nie docierają, podłącz usługę pocztową przez wtyczkę SMTP. Freesletter użyje jej automatycznie."
+
+#: src/Admin/SettingsPage.php:241
+msgid "Keep \"Emails per hour\" below the limit of your host."
+msgstr "Ustaw „Wiadomości na godzinę” poniżej limitu swojego hostingu."
+
+#: src/Admin/SettingsPage.php:242
+msgid "Your site cannot see bounces. Mark addresses that come back as \"Bounced\" in the subscriber list."
+msgstr "Strona nie widzi zwrotów. Adresy, z których wiadomości wracają, oznacz na liście jako „Odrzucone”."
+
+#: src/Admin/SettingsPage.php:244
+msgid "Sending is slow or stops?"
+msgstr "Wysyłka jest wolna lub staje?"
+
+#: src/Admin/SettingsPage.php:245
+msgid "WordPress runs background work when someone visits your site. On quiet sites, ask your host for a real cron job that opens this address every five minutes:"
+msgstr "WordPress wykonuje zadania w tle, gdy ktoś odwiedza stronę. Jeśli odwiedzin jest mało, poproś hosting o prawdziwe zadanie cron, które co pięć minut otwiera ten adres:"
+
+#: src/Admin/SettingsPage.php:248
+msgid "Report a problem"
+msgstr "Zgłoś problem"
+
+#: src/Admin/SettingsPage.php:249
+msgid "Copy this information and paste it into a new issue on GitHub. It holds no email addresses, names or passwords, but please read it first, as issues are public."
+msgstr "Skopiuj te informacje i wklej je do nowego zgłoszenia na GitHubie. Nie zawierają adresów e-mail, nazwisk ani haseł, ale przeczytaj je najpierw, bo zgłoszenia są publiczne."
+
+#: src/Admin/SettingsPage.php:250
+msgid "System information"
+msgstr "Informacje o systemie"
+
+#: src/Admin/SettingsPage.php:251
+msgid "Copy system info"
+msgstr "Kopiuj informacje"
+
+#: src/Admin/SettingsPage.php:252
+msgid "Open a new issue"
+msgstr "Otwórz nowe zgłoszenie"
+
+#: src/Admin/SettingsPage.php:268
+msgid "Settings saved."
+msgstr "Ustawienia zapisane."
+
+#: src/Admin/SettingsPage.php:276
+msgid "If you can read this, your site can send email. Check that it did not land in the spam folder."
+msgstr "Jeśli to czytasz, Twoja strona potrafi wysyłać e-maile. Sprawdź, czy wiadomość nie trafiła do spamu."
+
+#: src/Admin/SettingsPage.php:277
+msgid "Test email"
+msgstr "Wiadomość testowa"
+
+#: src/Admin/SettingsPage.php:278
+msgid "Freesletter test email"
+msgstr "Wiadomość testowa Freesletter"
+
+#. translators: %s: error message
+#: src/Admin/SettingsPage.php:282
+msgid "Test email handed to your mail server. Please check the inbox."
+msgstr "Wiadomość testowa przekazana serwerowi poczty. Sprawdź skrzynkę."
+
+#. translators: %s: number of subscribers
+#: src/Admin/SubscribersPage.php:44
+#, php-format
+msgid "%s subscriber changed."
+msgid_plural "%s subscribers changed."
+msgstr[0] "Zmieniono %s subskrybenta."
+msgstr[1] "Zmieniono %s subskrybentów."
+msgstr[2] "Zmieniono %s subskrybentów."
+
+#: src/Admin/SubscribersPage.php:93
+#: src/Admin/SubscribersPage.php:118
+msgid "Add subscriber"
+msgstr "Dodaj subskrybenta"
+
+#: src/Admin/SubscribersPage.php:101
+msgid "Search"
+msgstr "Szukaj"
+
+#: src/Admin/SubscribersPage.php:123
+#: src/Frontend/Pages.php:214
+#: src/Frontend/SignupForm.php:153
+#: src/Privacy.php:72
+msgid "First name"
+msgstr "Imię"
+
+#: src/Admin/SubscribersPage.php:124
+#: src/Frontend/Pages.php:215
+#: src/Privacy.php:73
+#: src/Renderer.php:63
+msgid "Last name"
+msgstr "Nazwisko"
+
+#: src/Admin/SubscribersPage.php:126
+msgid "New subscribers added as \"Pending\" receive the confirmation email."
+msgstr "Nowe osoby dodane jako „Oczekujące” dostają wiadomość z prośbą o potwierdzenie."
+
+#: src/Admin/SubscribersPage.php:127
+msgid "e.g. paper form at the shop, 3 May"
+msgstr "np. formularz papierowy w sklepie, 3 maja"
+
+#: src/Admin/SubscribersPage.php:128
+msgid "Required to mark someone as confirmed yourself."
+msgstr "Wymagane, gdy samodzielnie oznaczasz kogoś jako potwierdzonego."
+
+#: src/Admin/SubscribersPage.php:137
+#: src/Admin/SubscribersTable.php:68
+msgid "Send confirmation email"
+msgstr "Wyślij prośbę o potwierdzenie"
+
+#: src/Admin/SubscribersPage.php:139
+msgid "Delete this subscriber and their consent record?"
+msgstr "Usunąć tę osobę i jej rejestr zgód?"
+
+#: src/Admin/SubscribersPage.php:142
+msgid "Consent record"
+msgstr "Rejestr zgód"
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:89
+#: src/Privacy.php:100
+msgid "Time"
+msgstr "Czas"
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:85
+#: src/Privacy.php:98
+msgid "Action"
+msgstr "Działanie"
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:86
+msgid "Text"
+msgstr "Treść"
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Admin/SubscribersTable.php:47
+#: src/Privacy.php:87
+msgid "Source"
+msgstr "Źródło"
+
+#: src/Admin/SubscribersPage.php:143
+#: src/Privacy.php:88
+msgid "IP address"
+msgstr "Adres IP"
+
+#: src/Admin/SubscribersPage.php:177
+msgid "Subscriber saved."
+msgstr "Subskrybent zapisany."
+
+#: src/Admin/SubscribersPage.php:187
+msgid "Subscriber deleted."
+msgstr "Subskrybent usunięty."
+
+#: src/Admin/SubscribersPage.php:199
+msgid "Confirmation email sent."
+msgstr "Wysłano prośbę o potwierdzenie."
+
+#: src/Admin/SubscribersPage.php:199
+msgid "Not sent. Wait two minutes between tries, and check the mail settings."
+msgstr "Nie wysłano. Odczekaj dwie minuty między próbami i sprawdź ustawienia poczty."
+
+#: src/Admin/SubscribersTable.php:48
+#: src/Privacy.php:76
+msgid "Signed up"
+msgstr "Data zapisu"
+
+#: src/Admin/SubscribersTable.php:69
+#: src/Frontend/Pages.php:181
+#: src/Frontend/Pages.php:184
+#: src/Renderer.php:370
+msgid "Unsubscribe"
+msgstr "Wypisz się"
+
+#: src/Admin/SubscribersTable.php:70
+msgid "Mark as bounced"
+msgstr "Oznacz jako odrzucone"
+
+#. translators: %s: list name
+#: src/Admin/SubscribersTable.php:75
+#, php-format
+msgid "Add to list: %s"
+msgstr "Dodaj do listy: %s"
+
+#. translators: %s: list name
+#: src/Admin/SubscribersTable.php:77
+#, php-format
+msgid "Remove from list: %s"
+msgstr "Usuń z listy: %s"
+
+#: src/Admin/SubscribersTable.php:115
+msgid "Filter by list"
+msgstr "Filtruj według listy"
+
+#: src/Admin/SubscribersTable.php:117
+msgid "Filter"
+msgstr "Filtruj"
+
+#. translators: %s: email address
+#: src/Admin/SubscribersTable.php:153
+#, php-format
+msgid "Select %s"
+msgstr "Zaznacz %s"
+
+#: src/Admin/SubscribersTable.php:163
+msgid "Edit"
+msgstr "Edytuj"
+
+#: src/Admin/SubscribersTable.php:193
+msgid "No subscribers found."
+msgstr "Nie znaleziono subskrybentów."
+
+#: src/Campaigns.php:22
+msgid "Draft"
+msgstr "Szkic"
+
+#: src/Campaigns.php:23
+msgid "Scheduled"
+msgstr "Zaplanowana"
+
+#: src/Campaigns.php:25
+msgid "Paused"
+msgstr "Wstrzymana"
+
+#: src/Campaigns.php:27
+msgid "Cancelled"
+msgstr "Anulowana"
+
+#: src/Campaigns.php:78
+msgid "Untitled campaign"
+msgstr "Kampania bez nazwy"
+
+#. translators: %s: campaign name
+#: src/Campaigns.php:107
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (kopia)"
+
+#. translators: %s: email subject
+#: src/Campaigns.php:277
+#, php-format
+msgid "[Test] %s"
+msgstr "[Test] %s"
+
+#: src/Coupons.php:59
+msgid "Freesletter signup coupon"
+msgstr "Kupon Freesletter za zapis"
+
+#: src/Frontend/Pages.php:135
+msgid "Please try again"
+msgstr "Spróbuj ponownie"
+
+#: src/Frontend/Pages.php:137
+msgid "Almost there"
+msgstr "Jeszcze jeden krok"
+
+#: src/Frontend/Pages.php:152
+msgid "Subscription confirmed"
+msgstr "Zapis potwierdzony"
+
+#: src/Frontend/Pages.php:152
+#: src/Frontend/SignupForm.php:238
+msgid "Thank you! You are on the list."
+msgstr "Dziękujemy! Jesteś na liście."
+
+#: src/Frontend/Pages.php:155
+msgid "Confirm your subscription"
+msgstr "Potwierdź zapis"
+
+#. translators: %s: email address
+#: src/Frontend/Pages.php:157
+#, php-format
+msgid "Press the button to receive our newsletter at %s."
+msgstr "Naciśnij przycisk, aby otrzymywać nasz newsletter na adres %s."
+
+#: src/Frontend/Pages.php:178
+msgid "You are unsubscribed"
+msgstr "Wypisano z newslettera"
+
+#: src/Frontend/Pages.php:178
+msgid "You will not receive any more newsletters from us."
+msgstr "Nie będziemy już wysyłać Ci newslettera."
+
+#. translators: %s: email address
+#: src/Frontend/Pages.php:183
+#, php-format
+msgid "Stop sending newsletters to %s?"
+msgstr "Przestać wysyłać newsletter na adres %s?"
+
+#: src/Frontend/Pages.php:185
+msgid "Change my preferences instead"
+msgstr "Wolę zmienić ustawienia"
+
+#: src/Frontend/Pages.php:200
+msgid "Not subscribed"
+msgstr "Brak subskrypcji"
+
+#: src/Frontend/Pages.php:200
+msgid "This address does not receive our newsletter at the moment."
+msgstr "Ten adres nie otrzymuje obecnie naszego newslettera."
+
+#: src/Frontend/Pages.php:210
+msgid "Your preferences are saved."
+msgstr "Twoje ustawienia zostały zapisane."
+
+#: src/Frontend/Pages.php:221
+msgid "Unsubscribe from everything"
+msgstr "Wypisz się ze wszystkiego"
+
+#: src/Frontend/Pages.php:222
+msgid "Newsletter preferences"
+msgstr "Ustawienia newslettera"
+
+#: src/Frontend/Pages.php:240
+msgid "This link no longer works"
+msgstr "Ten link już nie działa"
+
+#: src/Frontend/Pages.php:240
+msgid "It may be old or incomplete. Please use the link from the newest email."
+msgstr "Może być stary lub niepełny. Użyj linku z najnowszej wiadomości."
+
+#: src/Frontend/SignupForm.php:156
+#: src/Renderer.php:64
+msgid "Email address"
+msgstr "Adres e-mail"
+
+#: src/Frontend/SignupForm.php:160
+msgid "What would you like to receive?"
+msgstr "Co chcesz otrzymywać?"
+
+#: src/Frontend/SignupForm.php:173
+#: src/Subscribers.php:121
+msgid "Something went wrong. Please try again."
+msgstr "Coś poszło nie tak. Spróbuj ponownie."
+
+#: src/Frontend/SignupForm.php:216
+msgid "Too many tries. Please wait an hour and try again."
+msgstr "Zbyt wiele prób. Odczekaj godzinę i spróbuj ponownie."
+
+#: src/Frontend/SignupForm.php:219
+msgid "Please tick the box to agree."
+msgstr "Zaznacz pole, aby wyrazić zgodę."
+
+#: src/Frontend/Widget.php:23
+msgid "Newsletter signup (Freesletter)"
+msgstr "Zapis do newslettera (Freesletter)"
+
+#: src/Frontend/Widget.php:58
+msgid "Title"
+msgstr "Tytuł"
+
+#: src/Importer.php:31
+msgid "The file could not be read."
+msgstr "Nie udało się odczytać pliku."
+
+#: src/Importer.php:52
+msgid "The first row must have a column named \"email\"."
+msgstr "Pierwszy wiersz musi mieć kolumnę „email”."
+
+#: src/Privacy.php:51
+msgid "If you join our newsletter, we store your email address, your name if you give it, your choice of lists, and a record of your consent (the text you agreed to, the time and, if enabled, your IP address). We may record whether you open our emails and which links you follow. You can unsubscribe through the link in every email."
+msgstr "Jeśli zapiszesz się do naszego newslettera, przechowujemy Twój adres e-mail, imię (jeśli je podasz), wybrane listy oraz zapis zgody (jej treść, czas i, jeśli ta opcja jest włączona, adres IP). Możemy zapisywać, czy otwierasz nasze wiadomości i które linki klikasz. Możesz się wypisać przez link w każdej wiadomości."
+
+#: src/Privacy.php:52
+msgid "If you received a signup coupon, we keep a coded fingerprint of your address after erasure, only to prevent a second coupon."
+msgstr "Jeśli otrzymasz kupon za zapis, po usunięciu danych zachowujemy zakodowany odcisk Twojego adresu, wyłącznie po to, by nie wydać drugiego kuponu."
+
+#: src/Privacy.php:77
+#: src/Renderer.php:39
+msgid "Coupon"
+msgstr "Kupon"
+
+#: src/Privacy.php:111
+#: src/Schema.php:200
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: src/Queue.php:179
+msgid "Sending was interrupted. Not repeated, to avoid a double email."
+msgstr "Wysyłka została przerwana. Nie powtórzono jej, aby uniknąć podwójnej wiadomości."
+
+#. translators: 1: number of failures, 2: error message
+#: src/Queue.php:322
+#, php-format
+msgid "Paused after %1$d failures in a row. Last error: %2$s"
+msgstr "Wstrzymano po %1$d błędach z rzędu. Ostatni błąd: %2$s"
+
+#. translators: %s: campaign name
+#: src/Queue.php:327
+#, php-format
+msgid "Campaign \"%s\" was paused"
+msgstr "Kampania „%s” została wstrzymana"
+
+#: src/Renderer.php:21
+msgid "Hi {first_name|there},"
+msgstr "Cześć, {first_name|miło Cię widzieć}!"
+
+#: src/Renderer.php:24
+msgid "Announcement"
+msgstr "Ogłoszenie"
+
+#: src/Renderer.php:25
+msgid "Coloured header with a large headline."
+msgstr "Kolorowy nagłówek z dużym tytułem."
+
+#: src/Renderer.php:26
+msgid "Write your news here."
+msgstr "Tu wpisz swoje nowości."
+
+#: src/Renderer.php:26
+msgid "Read more"
+msgstr "Czytaj więcej"
+
+#: src/Renderer.php:29
+msgid "Digest"
+msgstr "Przegląd wpisów"
+
+#: src/Renderer.php:30
+msgid "Your latest posts with pictures and summaries."
+msgstr "Najnowsze wpisy ze zdjęciami i streszczeniami."
+
+#: src/Renderer.php:31
+msgid "Here is what we published recently."
+msgstr "Oto, co ostatnio opublikowaliśmy."
+
+#: src/Renderer.php:34
+msgid "Product promo"
+msgstr "Promocja produktów"
+
+#: src/Renderer.php:35
+msgid "Products from your WooCommerce shop."
+msgstr "Produkty z Twojego sklepu WooCommerce."
+
+#: src/Renderer.php:36
+msgid "New in our shop:"
+msgstr "Nowości w naszym sklepie:"
+
+#: src/Renderer.php:40
+msgid "A discount code in a highlighted box."
+msgstr "Kod rabatowy w wyróżnionej ramce."
+
+#: src/Renderer.php:41
+msgid "Enjoy a discount on your next order."
+msgstr "Skorzystaj ze zniżki na kolejne zamówienie."
+
+#: src/Renderer.php:41
+msgid "Shop now"
+msgstr "Przejdź do sklepu"
+
+#: src/Renderer.php:44
+msgid "Plain"
+msgstr "Prosty"
+
+#: src/Renderer.php:45
+msgid "Looks like a personal email."
+msgstr "Wygląda jak osobista wiadomość."
+
+#: src/Renderer.php:46
+msgid "Write your message here."
+msgstr "Tu wpisz swoją wiadomość."
+
+#: src/Renderer.php:49
+msgid "Custom HTML"
+msgstr "Własny HTML"
+
+#: src/Renderer.php:50
+msgid "Your own complete HTML. An unsubscribe link is added if you leave it out."
+msgstr "Twój własny, pełny kod HTML. Jeśli pominiesz link do wypisania, zostanie dodany."
+
+#: src/Renderer.php:62
+msgid "First name, or the word after the line if unknown"
+msgstr "Imię albo tekst po kresce, gdy imię jest nieznane"
+
+#: src/Renderer.php:65
+msgid "Name of your site"
+msgstr "Nazwa Twojej strony"
+
+#: src/Renderer.php:66
+msgid "Address of your site"
+msgstr "Adres Twojej strony"
+
+#: src/Renderer.php:67
+msgid "Button"
+msgstr "Przycisk"
+
+#: src/Renderer.php:68
+msgid "Latest posts"
+msgstr "Najnowsze wpisy"
+
+#: src/Renderer.php:69
+msgid "Unsubscribe link"
+msgstr "Link do wypisania"
+
+#: src/Renderer.php:70
+msgid "Preferences link"
+msgstr "Link do ustawień"
+
+#: src/Renderer.php:74
+msgid "Latest products"
+msgstr "Najnowsze produkty"
+
+#: src/Renderer.php:75
+msgid "Chosen products, by ID"
+msgstr "Wybrane produkty, według ID"
+
+#: src/Renderer.php:76
+msgid "Coupon box: the code of this campaign, or the reader's signup coupon"
+msgstr "Ramka z kuponem: kod tej kampanii albo kupon odbiorcy za zapis"
+
+#: src/Renderer.php:77
+msgid "Only the coupon code"
+msgstr "Sam kod kuponu"
+
+#: src/Renderer.php:369
+#: src/SystemEmails.php:42
+msgid "Change my preferences"
+msgstr "Zmień moje ustawienia"
+
+#: src/Settings.php:35
+msgid "Join our newsletter"
+msgstr "Zapisz się do newslettera"
+
+#: src/Settings.php:36
+msgid "Subscribe"
+msgstr "Zapisz się"
+
+#: src/Settings.php:38
+msgid "I agree to receive the newsletter by email. I can unsubscribe at any time."
+msgstr "Zgadzam się na otrzymywanie newslettera e-mailem. Mogę się wypisać w każdej chwili."
+
+#: src/Settings.php:39
+msgid "Thanks! Please check your inbox and confirm your email address."
+msgstr "Dziękujemy! Sprawdź skrzynkę i potwierdź swój adres e-mail."
+
+#: src/Settings.php:44
+msgid "Send me news and offers by email. I can unsubscribe at any time."
+msgstr "Chcę otrzymywać nowości i oferty e-mailem. Mogę się wypisać w każdej chwili."
+
+#: src/Settings.php:47
+msgid "Please confirm your subscription"
+msgstr "Potwierdź zapis do newslettera"
+
+#: src/Settings.php:48
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"Please confirm that you want to receive the newsletter from {site_name}.\n"
+"\n"
+"If you did not ask for this, you can ignore this email."
+msgstr ""
+"Cześć, {first_name|miło Cię widzieć}!\n"
+"\n"
+"Potwierdź, że chcesz otrzymywać newsletter od {site_name}.\n"
+"\n"
+"Jeśli to nie Twoja prośba, zignoruj tę wiadomość."
+
+#: src/Settings.php:49
+msgid "Confirm my subscription"
+msgstr "Potwierdzam zapis"
+
+#: src/Settings.php:51
+msgid "Welcome to {site_name}"
+msgstr "Witamy w {site_name}"
+
+#: src/Settings.php:52
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"Thanks for confirming. You are now on our list."
+msgstr ""
+"Cześć, {first_name|miło Cię widzieć}!\n"
+"\n"
+"Dziękujemy za potwierdzenie. Jesteś już na naszej liście."
+
+#: src/Settings.php:54
+msgid "You have been unsubscribed"
+msgstr "Wypisano Cię z newslettera"
+
+#: src/Settings.php:55
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"You will not receive any more newsletters from {site_name}."
+msgstr ""
+"Cześć, {first_name|dziękujemy za wspólny czas}!\n"
+"\n"
+"Nie będziesz już otrzymywać newslettera od {site_name}."
+
+#: src/Settings.php:68
+msgid "Here is your thank-you coupon:"
+msgstr "Oto Twój kupon w podziękowaniu:"
+
+#: src/Subscribers.php:26
+msgid "Pending"
+msgstr "Oczekujące"
+
+#: src/Subscribers.php:27
+msgid "Confirmed"
+msgstr "Potwierdzone"
+
+#: src/Subscribers.php:29
+msgid "Bounced"
+msgstr "Odrzucone"
+
+#: src/Subscribers.php:295
+msgid "This email address is already on the list."
+msgstr "Ten adres e-mail jest już na liście."
+
+#: src/Subscribers.php:301
+msgid "To mark someone as confirmed, say how they gave consent. Otherwise choose \"Pending\" and send them a confirmation email."
+msgstr "Aby oznaczyć kogoś jako potwierdzonego, podaj, w jaki sposób wyraził zgodę. W przeciwnym razie wybierz „Oczekujące” i wyślij prośbę o potwierdzenie."
+
+#: src/SystemEmails.php:40
+msgid "You are already subscribed"
+msgstr "Już otrzymujesz nasz newsletter"
+
+#: src/SystemEmails.php:41
+msgid ""
+"Hi {first_name|there},\n"
+"\n"
+"This address already receives the newsletter from {site_name}, so there is nothing to do. You can change what you receive at any time."
+msgstr ""
+"Cześć, {first_name|miło Cię widzieć}!\n"
+"\n"
+"Ten adres już otrzymuje newsletter od {site_name}, więc nie musisz nic robić. W każdej chwili możesz zmienić, co otrzymujesz."
+
+#: src/Updater.php:68
+msgid "Could not reach GitHub. Please try again later."
+msgstr "Nie udało się połączyć z GitHubem. Spróbuj później."
+
+#: blocks/signup/editor.js:21
+msgid "Form"
+msgstr "Formularz"
+
+#: blocks/signup/editor.js:23
+msgid "Heading"
+msgstr "Nagłówek"
+
+#: blocks/signup/editor.js:24
+msgid "Leave empty to use the heading from the settings."
+msgstr "Zostaw puste, aby użyć nagłówka z ustawień."
+
+#: blocks/signup/editor.js:46
+msgid "Let visitors choose"
+msgstr "Pozwól odwiedzającym wybierać"
+
+#: blocks/signup/editor.js:47
+msgid "Visitors only see public lists."
+msgstr "Odwiedzający widzą tylko listy publiczne."
+
+#: blocks/signup/block.json
+msgctxt "block title"
+msgid "Newsletter signup"
+msgstr "Zapis do newslettera"
+
+#: blocks/signup/block.json
+msgctxt "block description"
+msgid "A form to join your newsletter."
+msgstr "Formularz zapisu do newslettera."
+
+#: blocks/signup/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr "newsletter"
+
+#: blocks/signup/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr "e-mail"
+
+#: blocks/signup/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr "zapis"
+
+#: src/Admin/CampaignsPage.php:293
+msgid "Waiting because your limit of emails per hour is reached. Sending continues by itself."
+msgstr "Kampania czeka, bo osiągnięto limit wiadomości na godzinę. Wysyłka ruszy dalej sama."

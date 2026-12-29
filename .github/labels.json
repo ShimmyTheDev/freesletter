@@ -1,0 +1,18 @@
+[
+  { "name": "bug", "color": "d73a4a", "description": "Something does not work" },
+  { "name": "enhancement", "color": "a2eeef", "description": "New feature or improvement" },
+  { "name": "question", "color": "d876e3", "description": "Better answered in Discussions" },
+  { "name": "documentation", "color": "0075ca", "description": "Readme, help texts, translations" },
+  { "name": "area: sending", "color": "c5def5", "description": "Queue, mail server, limits" },
+  { "name": "area: signup", "color": "c5def5", "description": "Forms, consent, confirmation" },
+  { "name": "area: campaigns", "color": "c5def5", "description": "Editor, templates, audiences" },
+  { "name": "area: woocommerce", "color": "c5def5", "description": "Coupons, checkout, revenue" },
+  { "name": "area: analytics", "color": "c5def5", "description": "Reports and tracking" },
+  { "name": "area: privacy", "color": "c5def5", "description": "Personal data, export, erase" },
+  { "name": "needs triage", "color": "ededed", "description": "Not looked at by the maintainer yet" },
+  { "name": "needs info", "color": "fbca04", "description": "Waiting for details from the reporter" },
+  { "name": "possible duplicate", "color": "cfd3d7", "description": "May already be reported" },
+  { "name": "good first issue", "color": "7057ff", "description": "Good for newcomers" },
+  { "name": "help wanted", "color": "008672", "description": "Help is welcome" },
+  { "name": "claude review", "color": "f0b37e", "description": "Maintainer: ask Claude to review this pull request" }
+]

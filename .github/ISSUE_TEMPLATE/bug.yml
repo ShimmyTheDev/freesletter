@@ -1,0 +1,41 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug, needs triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Issues are public: please leave out email addresses, passwords and customer data.
+        **Security problem?** Do not open an issue. [Report it privately](https://github.com/ShimmyTheDev/freesletter/security/advisories/new).
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: What did you see, and what did you expect instead? }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: How can we see it ourselves?, placeholder: "1. Go to Freesletter > Campaigns\n2. Click ...\n3. ..." }
+    validations: { required: true }
+  - type: textarea
+    id: system
+    attributes:
+      label: System info
+      description: In WordPress, open **Freesletter > Settings > Help**, press **Copy system info** and paste it here. It includes the plugin, WordPress, WooCommerce and PHP versions.
+      render: text
+    validations: { required: true }
+  - type: dropdown
+    id: mail
+    attributes:
+      label: How does your site send email?
+      options: [My web host (WordPress default), An SMTP plugin with my own mailbox, 'A mail service (Brevo, Mailgun, Amazon SES, ...)', I do not know]
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes: { label: Error messages, description: 'From the campaign report, wp-content/debug.log, or the browser console.', render: text }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - { label: I use the latest version of Freesletter, required: true }
+        - { label: I searched the existing issues, required: true }
+        - { label: I removed private data, required: true }

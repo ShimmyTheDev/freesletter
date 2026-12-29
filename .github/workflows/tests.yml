@@ -1,0 +1,43 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: composer install --no-interaction --no-progress
+      - run: composer lint
+      - run: composer validate --strict
+      - run: bin/build.sh
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: PHP 8.1 with the latest WordPress, php: '8.1', script: bin/setup.sh && bin/test.sh }
+          - { name: PHP 8.5 with the latest WordPress, php: '8.5', script: bin/setup.sh && bin/test.sh }
+          - { name: Oldest supported versions, php: '8.1', script: bin/test-oldest.sh }
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - run: ${{ matrix.script }}
+        env: { PHP_VERSION: '${{ matrix.php }}' }
+  # One fixed name for the branch protection, whatever the matrix looks like.
+  passed:
+    name: Tests passed
+    if: always()
+    needs: [lint, test]
+    runs-on: ubuntu-latest
+    steps:
+      - run: '[ "$RESULTS" = "success success" ]'
+        env: { RESULTS: '${{ needs.lint.result }} ${{ needs.test.result }}' }

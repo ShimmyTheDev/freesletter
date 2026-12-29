@@ -1,0 +1,66 @@
+name: Claude review
+# Runs when the maintainer adds the label "claude review" to a pull request.
+#
+# pull_request_target gives access to the API key, also for forks. That is safe only because the
+# code of the pull request is never checked out or run: Claude gets the diff as a text file.
+# Do not add a step here that checks out or runs the pull request.
+on:
+  pull_request_target:
+    types: [labeled]
+permissions: {}
+jobs:
+  read:
+    if: github.event.label.name == 'claude review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      answer: ${{ steps.claude.outputs.answer }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - id: collect
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          [ "$HAS_KEY" = true ] || { echo "::notice::No ANTHROPIC_API_KEY secret, so no review."; exit 0; }
+          mkdir -p triage
+          gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json title,body > triage/pr.json
+          gh pr diff "$PR" --repo "$GITHUB_REPOSITORY" > triage/pr.diff
+          echo "go=true" >> "$GITHUB_OUTPUT"
+      - id: claude
+        if: steps.collect.outputs.go == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          npm install --global --silent @anthropic-ai/claude-code@2.1.358
+          echo "answer=$(.github/claude/run.sh review claude-opus-5-6 3.00)" >> "$GITHUB_OUTPUT"
+  post:
+    needs: read
+    if: needs.read.outputs.answer != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          ANSWER: ${{ needs.read.outputs.answer }}
+        with:
+          script: |
+            const { review } = require('./.github/claude/post.cjs');
+            const target = { ...context.repo, issue_number: context.issue.number };
+            await github.rest.issues.createComment({ ...target, body: review(JSON.parse(process.env.ANSWER)) });
+            await github.rest.issues.removeLabel({ ...target, name: 'claude review' });

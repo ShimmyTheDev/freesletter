@@ -1,0 +1,70 @@
+name: Issue triage
+# Claude's first look at new issues. Anyone can write an issue, so the work is split:
+# "read" runs Claude without any right to change things, "post" checks the answer and posts it.
+on:
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: read
+    outputs:
+      answer: ${{ steps.claude.outputs.answer }}
+      known: ${{ steps.collect.outputs.known }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - id: collect
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+          MAX_PER_DAY: 20
+        with:
+          script: |
+            const fs = require('fs');
+            const issue = context.payload.issue;
+            const { data } = await github.rest.issues.listForRepo({ ...context.repo, state: 'all', per_page: 100 });
+            const others = data.filter(i => !i.pull_request && i.number !== issue.number);
+            const today = others.filter(i => Date.now() - new Date(i.created_at) < 864e5).length;
+            if (process.env.HAS_KEY !== 'true') return core.notice('No ANTHROPIC_API_KEY secret, so no triage.');
+            if (today >= Number(process.env.MAX_PER_DAY)) return core.notice('Daily limit reached.');
+            fs.mkdirSync('triage', { recursive: true });
+            fs.writeFileSync('triage/issue.json', JSON.stringify({ title: issue.title, body: (issue.body || '').slice(0, 20000), labels: issue.labels.map(l => l.name) }, null, 1));
+            fs.writeFileSync('triage/issues.json', JSON.stringify(others.map(i => ({ number: i.number, state: i.state, title: i.title, body: (i.body || '').slice(0, 500) })), null, 1));
+            core.setOutput('known', JSON.stringify(others.map(i => i.number)));
+            core.setOutput('go', 'true');
+      - id: claude
+        if: steps.collect.outputs.go == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          npm install --global --silent @anthropic-ai/claude-code@2.1.358
+          echo "answer=$(.github/claude/run.sh triage claude-sonnet-5-6 0.50)" >> "$GITHUB_OUTPUT"
+  post:
+    needs: read
+    if: needs.read.outputs.answer != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          ANSWER: ${{ needs.read.outputs.answer }}
+          KNOWN: ${{ needs.read.outputs.known }}
+        with:
+          script: |
+            const { triage } = require('./.github/claude/post.cjs');
+            const { labels, body } = triage(JSON.parse(process.env.ANSWER), JSON.parse(process.env.KNOWN));
+            const target = { ...context.repo, issue_number: context.issue.number };
+            if (labels.length) await github.rest.issues.addLabels({ ...target, labels });
+            await github.rest.issues.createComment({ ...target, body });

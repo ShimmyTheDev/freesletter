@@ -1,0 +1,50 @@
+.freesletter-card { box-sizing: border-box; max-width: 1100px; margin: 16px 0; padding: 16px 20px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; }
+.freesletter-card h2:first-child, .freesletter-card h2 { margin-top: 4px; }
+.freesletter-inline { display: inline-block; margin: 0 2px 2px 0; }
+.freesletter-box { display: block; margin: 6px 0; }
+.freesletter fieldset { margin: 12px 0; }
+.freesletter fieldset legend { font-weight: 600; }
+.freesletter-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; max-width: 1100px; margin: 16px 0; }
+.freesletter-tile { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid #dcdcde; border-radius: 6px; background: #fff; color: #50575e; }
+.freesletter-tile strong { color: #1d2327; font-size: 24px; line-height: 1.2; }
+.freesletter-status { display: inline-block; padding: 2px 8px; border-radius: 4px; background: #f0f0f1; color: #1d2327; font-size: 12px; font-weight: 500; line-height: 1.6; vertical-align: middle; }
+.freesletter-status.is-confirmed, .freesletter-status.is-sent { background: #d5f0dc; }
+.freesletter-status.is-sending, .freesletter-status.is-scheduled { background: #d7e8fb; }
+.freesletter-status.is-pending { background: #fcf0c8; }
+.freesletter-status.is-paused, .freesletter-status.is-bounced { background: #f9d9d9; }
+.freesletter-warning { padding: 8px 12px; border-radius: 4px; background: #fcf0c8; }
+
+.freesletter-editor { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 0 20px; max-width: 1300px; }
+.freesletter-editor p > label:first-child { display: block; margin-bottom: 4px; font-weight: 600; }
+.freesletter-side .freesletter-card { position: relative; }
+.freesletter-side input[type=date] { width: 100%; }
+.freesletter-count strong { font-size: 20px; }
+@media (max-width: 1100px) { .freesletter-editor { display: block; } }
+.freesletter-templates { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.freesletter-templates label { display: flex; flex-direction: column; gap: 4px; padding: 10px; border: 2px solid #dcdcde; border-radius: 6px; cursor: pointer; }
+.freesletter-templates label:has(:checked) { border-color: #2271b1; }
+.freesletter-templates label:focus-within { outline: 2px solid #2271b1; outline-offset: 2px; }
+.freesletter-templates input { position: absolute; opacity: 0; }
+.freesletter-thumb { display: flex; flex-direction: column; gap: 6px; height: 76px; padding: 8px; border-radius: 4px; background: #f0f0f1; box-sizing: border-box; }
+.freesletter-thumb i { height: 8px; border-radius: 2px; background: #c3c4c7; }
+.freesletter-thumb.is-announcement i:first-child, .freesletter-thumb.is-promo i:first-child, .freesletter-thumb.is-coupon i:first-child { height: 22px; background: #2271b1; }
+.freesletter-thumb.is-digest i { height: 16px; }
+.freesletter-thumb.is-promo i:nth-child(n+2) { height: 14px; background: linear-gradient(90deg, #c3c4c7 47%, transparent 47% 53%, #c3c4c7 53%); }
+.freesletter-thumb.is-coupon i:last-child { height: 14px; border: 2px dashed #2271b1; background: none; box-sizing: border-box; }
+.freesletter-thumb.is-plain { background: #fff; border: 1px solid #dcdcde; }
+.freesletter-thumb.is-html i:nth-child(1) { width: 60%; }
+.freesletter-thumb.is-html i:nth-child(2) { width: 80%; margin-left: 12px; }
+.freesletter-tags td { padding: 4px 12px 4px 0; }
+
+.freesletter-chart { position: relative; --series-1: #257de0; --series-2: #f47230; }
+.freesletter-chart svg { display: block; width: 100%; height: auto; }
+.freesletter-chart text { fill: #50575e; font-size: 11px; }
+.freesletter-chart .grid { stroke: #e5e5e7; }
+.freesletter-chart .axis { stroke: #a7aaad; }
+.freesletter-chart .hit { fill: transparent; }
+.freesletter-chart .day:hover .hit { fill: #f0f0f1; }
+.freesletter-chart path.joined, .freesletter-legend .joined { fill: #257de0; background: #257de0; }
+.freesletter-chart path.left, .freesletter-legend .left { fill: #f47230; background: #f47230; }
+.freesletter-legend { display: flex; gap: 16px; margin-bottom: 8px; }
+.freesletter-legend i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
+.freesletter-tip { position: absolute; top: 0; padding: 4px 8px; border-radius: 4px; background: #1d2327; color: #fff; font-size: 12px; white-space: nowrap; pointer-events: none; transform: translateX(-50%); }
