@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Fixed: emails were partly in English on sites in another language when an administrator's own profile was set to English. Emails, default texts and new campaigns now always use the language of the site.
+- Default texts that 0.1.0 had stored in English are replaced by the translation. Texts you wrote yourself are kept.
+
 ## 0.1.0
 
 First version.

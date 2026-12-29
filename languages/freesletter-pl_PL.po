@@ -95,12 +95,12 @@ msgid "Dismiss"
 msgstr "Ukryj"
 
 #: src/Admin/CampaignsPage.php:36
-#: src/Admin/CampaignsPage.php:448
+#: src/Admin/CampaignsPage.php:449
 msgid "This campaign does not exist."
 msgstr "Ta kampania nie istnieje."
 
 #: src/Admin/CampaignsPage.php:69
-#: src/Admin/CampaignsPage.php:129
+#: src/Admin/CampaignsPage.php:130
 #: src/Admin/DashboardPage.php:49
 msgid "New campaign"
 msgstr "Nowa kampania"
@@ -122,18 +122,18 @@ msgid "Status"
 msgstr "Status"
 
 #: src/Admin/CampaignsPage.php:90
-#: src/Admin/CampaignsPage.php:276
+#: src/Admin/CampaignsPage.php:277
 #: src/Campaigns.php:26
 msgid "Sent"
 msgstr "Wysłano"
 
 #: src/Admin/CampaignsPage.php:91
-#: src/Admin/CampaignsPage.php:280
+#: src/Admin/CampaignsPage.php:281
 msgid "Opened (approx.)"
 msgstr "Otwarcia (ok.)"
 
 #: src/Admin/CampaignsPage.php:91
-#: src/Admin/CampaignsPage.php:281
+#: src/Admin/CampaignsPage.php:282
 msgid "Clicked"
 msgstr "Kliknięcia"
 
@@ -147,7 +147,7 @@ msgid "Actions"
 msgstr "Działania"
 
 #: src/Admin/CampaignsPage.php:105
-#: src/Admin/CampaignsPage.php:311
+#: src/Admin/CampaignsPage.php:312
 msgid "Duplicate"
 msgstr "Powiel"
 
@@ -162,326 +162,326 @@ msgstr "Usuń"
 msgid "Delete this campaign and its results? This cannot be undone."
 msgstr "Usunąć tę kampanię i jej wyniki? Tego nie można cofnąć."
 
-#: src/Admin/CampaignsPage.php:129
+#: src/Admin/CampaignsPage.php:130
 msgid "Edit campaign"
 msgstr "Edytuj kampanię"
 
-#: src/Admin/CampaignsPage.php:134
+#: src/Admin/CampaignsPage.php:135
 msgid "Subject"
 msgstr "Temat"
 
-#: src/Admin/CampaignsPage.php:136
+#: src/Admin/CampaignsPage.php:137
 msgid "Preview text"
 msgstr "Tekst podglądu"
 
-#: src/Admin/CampaignsPage.php:138
+#: src/Admin/CampaignsPage.php:139
 msgid "Shown after the subject in most inboxes."
 msgstr "Widoczny za tematem w większości skrzynek."
 
-#: src/Admin/CampaignsPage.php:139
+#: src/Admin/CampaignsPage.php:140
 msgid "Internal name"
 msgstr "Nazwa wewnętrzna"
 
-#: src/Admin/CampaignsPage.php:141
+#: src/Admin/CampaignsPage.php:142
 msgid "Only you see this. Empty: the subject is used."
 msgstr "Widzisz ją tylko Ty. Puste pole: użyty zostanie temat."
 
-#: src/Admin/CampaignsPage.php:143
 #: src/Admin/CampaignsPage.php:144
+#: src/Admin/CampaignsPage.php:145
 msgid "Template"
 msgstr "Szablon"
 
-#: src/Admin/CampaignsPage.php:154
+#: src/Admin/CampaignsPage.php:155
 msgid "Content"
 msgstr "Treść"
 
-#: src/Admin/CampaignsPage.php:167
+#: src/Admin/CampaignsPage.php:168
 msgid "HTML"
 msgstr "HTML"
 
-#: src/Admin/CampaignsPage.php:169
+#: src/Admin/CampaignsPage.php:170
 msgid "Merge tags you can use"
 msgstr "Znaczniki, których możesz użyć"
 
-#: src/Admin/CampaignsPage.php:179
+#: src/Admin/CampaignsPage.php:180
 msgid "Send"
 msgstr "Wysyłka"
 
-#: src/Admin/CampaignsPage.php:180
+#: src/Admin/CampaignsPage.php:181
 msgid "Save draft"
 msgstr "Zapisz szkic"
 
-#: src/Admin/CampaignsPage.php:182
+#: src/Admin/CampaignsPage.php:183
 msgid "Send a test to"
 msgstr "Wyślij test na adres"
 
-#: src/Admin/CampaignsPage.php:184
+#: src/Admin/CampaignsPage.php:185
 msgid "Save and send test"
 msgstr "Zapisz i wyślij test"
 
-#: src/Admin/CampaignsPage.php:186
+#: src/Admin/CampaignsPage.php:187
 msgid "Send later at"
 msgstr "Wyślij później o"
 
-#: src/Admin/CampaignsPage.php:189
+#: src/Admin/CampaignsPage.php:190
 msgid "Schedule"
 msgstr "Zaplanuj"
 
-#: src/Admin/CampaignsPage.php:190
+#: src/Admin/CampaignsPage.php:191
 msgid "Send this campaign now to everyone in the audience?"
 msgstr "Wysłać teraz tę kampanię do wszystkich wybranych odbiorców?"
 
-#: src/Admin/CampaignsPage.php:190
+#: src/Admin/CampaignsPage.php:191
 msgid "Send now"
 msgstr "Wyślij teraz"
 
-#: src/Admin/CampaignsPage.php:192
+#: src/Admin/CampaignsPage.php:193
 msgid "Your postal address is empty. Many countries require it in marketing email. Add it in the settings."
 msgstr "Brakuje Twojego adresu pocztowego. Wiele krajów wymaga go w wiadomościach marketingowych. Dodaj go w ustawieniach."
 
-#: src/Admin/CampaignsPage.php:196
+#: src/Admin/CampaignsPage.php:197
 msgid "Audience"
 msgstr "Odbiorcy"
 
-#: src/Admin/CampaignsPage.php:197
+#: src/Admin/CampaignsPage.php:198
 msgid "confirmed subscribers match"
 msgstr "potwierdzonych subskrybentów pasuje"
 
-#: src/Admin/CampaignsPage.php:198
+#: src/Admin/CampaignsPage.php:199
 msgid "Lists (none ticked: all)"
 msgstr "Listy (brak zaznaczenia: wszystkie)"
 
-#: src/Admin/CampaignsPage.php:199
+#: src/Admin/CampaignsPage.php:200
 msgid "Signed up from"
 msgstr "Zapis od"
 
-#: src/Admin/CampaignsPage.php:200
+#: src/Admin/CampaignsPage.php:201
 msgid "Signed up until"
 msgstr "Zapis do"
 
-#: src/Admin/CampaignsPage.php:201
-#: src/Admin/CampaignsPage.php:322
+#: src/Admin/CampaignsPage.php:202
+#: src/Admin/CampaignsPage.php:323
 msgid "Clicks"
 msgstr "Kliknięcia"
 
-#: src/Admin/CampaignsPage.php:208
-#: src/Admin/CampaignsPage.php:224
+#: src/Admin/CampaignsPage.php:209
+#: src/Admin/CampaignsPage.php:225
 msgid "Any"
 msgstr "Dowolnie"
 
-#: src/Admin/CampaignsPage.php:209
+#: src/Admin/CampaignsPage.php:210
 msgid "Clicked a link"
 msgstr "Kliknięto link"
 
-#: src/Admin/CampaignsPage.php:210
+#: src/Admin/CampaignsPage.php:211
 msgid "Did not click a link"
 msgstr "Nie kliknięto linku"
 
-#: src/Admin/CampaignsPage.php:215
+#: src/Admin/CampaignsPage.php:216
 msgid "Look back this many days (0: ever)"
 msgstr "Ile dni wstecz sprawdzać (0: od początku)"
 
-#: src/Admin/CampaignsPage.php:217
-#: src/Admin/CampaignsPage.php:283
+#: src/Admin/CampaignsPage.php:218
+#: src/Admin/CampaignsPage.php:284
 msgid "Orders"
 msgstr "Zamówienia"
 
-#: src/Admin/CampaignsPage.php:225
+#: src/Admin/CampaignsPage.php:226
 msgid "Has ordered"
 msgstr "Ma zamówienia"
 
-#: src/Admin/CampaignsPage.php:226
+#: src/Admin/CampaignsPage.php:227
 msgid "Has never ordered"
 msgstr "Nigdy nie zamawiał(a)"
 
-#: src/Admin/CampaignsPage.php:227
+#: src/Admin/CampaignsPage.php:228
 msgid "Has ordered, but not lately"
 msgstr "Zamawiał(a), ale nie ostatnio"
 
-#: src/Admin/CampaignsPage.php:232
+#: src/Admin/CampaignsPage.php:233
 msgid "\"Not lately\": days without an order"
 msgstr "„Nie ostatnio”: liczba dni bez zamówienia"
 
-#: src/Admin/CampaignsPage.php:233
+#: src/Admin/CampaignsPage.php:234
 msgid "Bought one of these products (IDs)"
 msgstr "Kupiono jeden z tych produktów (ID)"
 
-#: src/Admin/CampaignsPage.php:236
+#: src/Admin/CampaignsPage.php:237
 msgid "WooCommerce Analytics is switched off, so order rules may use old data."
 msgstr "Statystyki WooCommerce są wyłączone, więc reguły zamówień mogą używać starych danych."
 
-#: src/Admin/CampaignsPage.php:238
+#: src/Admin/CampaignsPage.php:239
 msgid "Coupon code for {coupon}"
 msgstr "Kod kuponu dla {coupon}"
 
-#: src/Admin/CampaignsPage.php:240
+#: src/Admin/CampaignsPage.php:241
 msgid "A code you created in WooCommerce. Empty: each reader sees their own signup coupon, if they have one."
 msgstr "Kod utworzony w WooCommerce. Puste pole: każdy widzi własny kupon za zapis, jeśli go ma."
 
-#: src/Admin/CampaignsPage.php:276
+#: src/Admin/CampaignsPage.php:277
 msgid "in audience"
 msgstr "w grupie odbiorców"
 
-#: src/Admin/CampaignsPage.php:277
+#: src/Admin/CampaignsPage.php:278
 msgid "Waiting"
 msgstr "Oczekuje"
 
-#: src/Admin/CampaignsPage.php:278
+#: src/Admin/CampaignsPage.php:279
 msgid "Failed"
 msgstr "Nieudane"
 
-#: src/Admin/CampaignsPage.php:279
+#: src/Admin/CampaignsPage.php:280
 msgid "Skipped"
 msgstr "Pominięto"
 
-#: src/Admin/CampaignsPage.php:279
+#: src/Admin/CampaignsPage.php:280
 msgid "left before sending"
 msgstr "wypisani przed wysyłką"
 
-#: src/Admin/CampaignsPage.php:282
+#: src/Admin/CampaignsPage.php:283
 #: src/Subscribers.php:28
 msgid "Unsubscribed"
 msgstr "Wypisani"
 
-#: src/Admin/CampaignsPage.php:181
-#: src/Admin/CampaignsPage.php:296
+#: src/Admin/CampaignsPage.php:182
+#: src/Admin/CampaignsPage.php:297
 msgid "Preview"
 msgstr "Podgląd"
 
-#: src/Admin/CampaignsPage.php:299
+#: src/Admin/CampaignsPage.php:300
 msgid "Back to draft"
 msgstr "Wróć do szkicu"
 
-#: src/Admin/CampaignsPage.php:302
+#: src/Admin/CampaignsPage.php:303
 msgid "Pause"
 msgstr "Wstrzymaj"
 
-#: src/Admin/CampaignsPage.php:305
+#: src/Admin/CampaignsPage.php:306
 msgid "Resume"
 msgstr "Wznów"
 
-#: src/Admin/CampaignsPage.php:306
+#: src/Admin/CampaignsPage.php:307
 msgid "Cancel the rest"
 msgstr "Anuluj resztę"
 
-#: src/Admin/CampaignsPage.php:306
+#: src/Admin/CampaignsPage.php:307
 msgid "Stop for good? Everyone still waiting will not receive it."
 msgstr "Zatrzymać na stałe? Osoby, które jeszcze czekają, nie dostaną wiadomości."
 
-#: src/Admin/CampaignsPage.php:309
+#: src/Admin/CampaignsPage.php:310
 msgid "Try failed again"
 msgstr "Ponów nieudane"
 
-#: src/Admin/CampaignsPage.php:319
+#: src/Admin/CampaignsPage.php:320
 msgid "Opens are approximate: Apple Mail loads images for everyone, and other apps block them. Clicks are more reliable."
 msgstr "Liczba otwarć jest przybliżona: Apple Mail wczytuje obrazy za wszystkich, a inne programy je blokują. Kliknięcia są pewniejsze."
 
-#: src/Admin/CampaignsPage.php:321
+#: src/Admin/CampaignsPage.php:322
 msgid "Links"
 msgstr "Linki"
 
-#: src/Admin/CampaignsPage.php:322
+#: src/Admin/CampaignsPage.php:323
 #: src/Privacy.php:99
 msgid "Link"
 msgstr "Link"
 
-#: src/Admin/CampaignsPage.php:322
+#: src/Admin/CampaignsPage.php:323
 msgid "People"
 msgstr "Osoby"
 
-#: src/Admin/CampaignsPage.php:329
+#: src/Admin/CampaignsPage.php:330
 msgid "Problems"
 msgstr "Problemy"
 
-#: src/Admin/CampaignsPage.php:330
+#: src/Admin/CampaignsPage.php:331
 #: src/Admin/SubscribersPage.php:122
 #: src/Admin/SubscribersTable.php:43
 #: src/Privacy.php:71
 msgid "Email"
 msgstr "E-mail"
 
-#: src/Admin/CampaignsPage.php:330
+#: src/Admin/CampaignsPage.php:331
 msgid "Reason"
 msgstr "Powód"
 
-#: src/Admin/CampaignsPage.php:332
+#: src/Admin/CampaignsPage.php:333
 msgid "(deleted)"
 msgstr "(usunięto)"
 
-#: src/Admin/CampaignsPage.php:401
+#: src/Admin/CampaignsPage.php:402
 msgid "This campaign can no longer be edited."
 msgstr "Tej kampanii nie można już edytować."
 
-#: src/Admin/CampaignsPage.php:409
+#: src/Admin/CampaignsPage.php:410
 #: src/Subscribers.php:114
 #: src/Subscribers.php:291
 msgid "Please enter a valid email address."
 msgstr "Podaj prawidłowy adres e-mail."
 
-#: src/Admin/CampaignsPage.php:412
+#: src/Admin/CampaignsPage.php:413
 msgid "Test sent."
 msgstr "Test wysłany."
 
 #. translators: %s: error message
-#: src/Admin/CampaignsPage.php:415
-#: src/Admin/SettingsPage.php:282
+#: src/Admin/CampaignsPage.php:416
+#: src/Admin/SettingsPage.php:286
 #, php-format
 msgid "The test could not be sent: %s"
 msgstr "Nie udało się wysłać testu: %s"
 
-#: src/Admin/CampaignsPage.php:419
+#: src/Admin/CampaignsPage.php:420
 msgid "Please add a subject and content first."
 msgstr "Najpierw dodaj temat i treść."
 
-#: src/Admin/CampaignsPage.php:425
+#: src/Admin/CampaignsPage.php:426
 msgid "Please choose a time in the future."
 msgstr "Wybierz godzinę w przyszłości."
 
-#: src/Admin/CampaignsPage.php:428
+#: src/Admin/CampaignsPage.php:429
 msgid "Campaign scheduled."
 msgstr "Kampania zaplanowana."
 
-#: src/Admin/CampaignsPage.php:432
+#: src/Admin/CampaignsPage.php:433
 msgid "Nobody matches this audience."
 msgstr "Nikt nie pasuje do tych warunków."
 
-#: src/Admin/CampaignsPage.php:435
+#: src/Admin/CampaignsPage.php:436
 msgid "Sending has started."
 msgstr "Wysyłka rozpoczęta."
 
-#: src/Admin/CampaignsPage.php:435
+#: src/Admin/CampaignsPage.php:436
 msgid "Sending could not start. Please try again."
 msgstr "Nie udało się rozpocząć wysyłki. Spróbuj ponownie."
 
-#: src/Admin/CampaignsPage.php:437
+#: src/Admin/CampaignsPage.php:438
 msgid "Draft saved."
 msgstr "Szkic zapisany."
 
-#: src/Admin/CampaignsPage.php:475
+#: src/Admin/CampaignsPage.php:476
 msgid "Campaign paused."
 msgstr "Kampania wstrzymana."
 
-#: src/Admin/CampaignsPage.php:485
+#: src/Admin/CampaignsPage.php:486
 msgid "Sending continues."
 msgstr "Wysyłka trwa dalej."
 
-#: src/Admin/CampaignsPage.php:495
+#: src/Admin/CampaignsPage.php:496
 msgid "Campaign cancelled."
 msgstr "Kampania anulowana."
 
-#: src/Admin/CampaignsPage.php:517
+#: src/Admin/CampaignsPage.php:518
 msgid "Failed messages will be tried again."
 msgstr "Nieudane wiadomości zostaną wysłane ponownie."
 
-#: src/Admin/CampaignsPage.php:517
+#: src/Admin/CampaignsPage.php:518
 msgid "Nothing to try again. Interrupted messages are never repeated."
 msgstr "Nie ma czego ponawiać. Przerwane wiadomości nigdy nie są powtarzane."
 
-#: src/Admin/CampaignsPage.php:528
+#: src/Admin/CampaignsPage.php:529
 msgid "Campaign copied."
 msgstr "Kampania skopiowana."
 
-#: src/Admin/CampaignsPage.php:541
+#: src/Admin/CampaignsPage.php:542
 msgid "Campaign deleted."
 msgstr "Kampania usunięta."
 
@@ -1135,20 +1135,20 @@ msgstr "Otwórz nowe zgłoszenie"
 msgid "Settings saved."
 msgstr "Ustawienia zapisane."
 
-#: src/Admin/SettingsPage.php:276
+#: src/Admin/SettingsPage.php:278
 msgid "If you can read this, your site can send email. Check that it did not land in the spam folder."
 msgstr "Jeśli to czytasz, Twoja strona potrafi wysyłać e-maile. Sprawdź, czy wiadomość nie trafiła do spamu."
 
-#: src/Admin/SettingsPage.php:277
+#: src/Admin/SettingsPage.php:279
 msgid "Test email"
 msgstr "Wiadomość testowa"
 
-#: src/Admin/SettingsPage.php:278
+#: src/Admin/SettingsPage.php:280
 msgid "Freesletter test email"
 msgstr "Wiadomość testowa Freesletter"
 
 #. translators: %s: error message
-#: src/Admin/SettingsPage.php:282
+#: src/Admin/SettingsPage.php:286
 msgid "Test email handed to your mail server. Please check the inbox."
 msgstr "Wiadomość testowa przekazana serwerowi poczty. Sprawdź skrzynkę."
 
@@ -1180,7 +1180,7 @@ msgstr "Imię"
 #: src/Admin/SubscribersPage.php:124
 #: src/Frontend/Pages.php:215
 #: src/Privacy.php:73
-#: src/Renderer.php:63
+#: src/Renderer.php:70
 msgid "Last name"
 msgstr "Nazwisko"
 
@@ -1261,7 +1261,7 @@ msgstr "Data zapisu"
 #: src/Admin/SubscribersTable.php:69
 #: src/Frontend/Pages.php:181
 #: src/Frontend/Pages.php:184
-#: src/Renderer.php:370
+#: src/Renderer.php:389
 msgid "Unsubscribe"
 msgstr "Wypisz się"
 
@@ -1413,7 +1413,7 @@ msgid "It may be old or incomplete. Please use the link from the newest email."
 msgstr "Może być stary lub niepełny. Użyj linku z najnowszej wiadomości."
 
 #: src/Frontend/SignupForm.php:156
-#: src/Renderer.php:64
+#: src/Renderer.php:71
 msgid "Email address"
 msgstr "Adres e-mail"
 
@@ -1464,7 +1464,7 @@ msgid "Coupon"
 msgstr "Kupon"
 
 #: src/Privacy.php:111
-#: src/Schema.php:200
+#: src/Schema.php:217
 msgid "Newsletter"
 msgstr "Newsletter"
 
@@ -1560,80 +1560,80 @@ msgstr "Własny HTML"
 msgid "Your own complete HTML. An unsubscribe link is added if you leave it out."
 msgstr "Twój własny, pełny kod HTML. Jeśli pominiesz link do wypisania, zostanie dodany."
 
-#: src/Renderer.php:62
+#: src/Renderer.php:69
 msgid "First name, or the word after the line if unknown"
 msgstr "Imię albo tekst po kresce, gdy imię jest nieznane"
 
-#: src/Renderer.php:65
+#: src/Renderer.php:72
 msgid "Name of your site"
 msgstr "Nazwa Twojej strony"
 
-#: src/Renderer.php:66
+#: src/Renderer.php:73
 msgid "Address of your site"
 msgstr "Adres Twojej strony"
 
-#: src/Renderer.php:67
+#: src/Renderer.php:74
 msgid "Button"
 msgstr "Przycisk"
 
-#: src/Renderer.php:68
+#: src/Renderer.php:75
 msgid "Latest posts"
 msgstr "Najnowsze wpisy"
 
-#: src/Renderer.php:69
+#: src/Renderer.php:76
 msgid "Unsubscribe link"
 msgstr "Link do wypisania"
 
-#: src/Renderer.php:70
+#: src/Renderer.php:77
 msgid "Preferences link"
 msgstr "Link do ustawień"
 
-#: src/Renderer.php:74
+#: src/Renderer.php:81
 msgid "Latest products"
 msgstr "Najnowsze produkty"
 
-#: src/Renderer.php:75
+#: src/Renderer.php:82
 msgid "Chosen products, by ID"
 msgstr "Wybrane produkty, według ID"
 
-#: src/Renderer.php:76
+#: src/Renderer.php:83
 msgid "Coupon box: the code of this campaign, or the reader's signup coupon"
 msgstr "Ramka z kuponem: kod tej kampanii albo kupon odbiorcy za zapis"
 
-#: src/Renderer.php:77
+#: src/Renderer.php:84
 msgid "Only the coupon code"
 msgstr "Sam kod kuponu"
 
-#: src/Renderer.php:369
-#: src/SystemEmails.php:42
+#: src/Renderer.php:388
+#: src/SystemEmails.php:54
 msgid "Change my preferences"
 msgstr "Zmień moje ustawienia"
 
-#: src/Settings.php:35
+#: src/Settings.php:112
 msgid "Join our newsletter"
 msgstr "Zapisz się do newslettera"
 
-#: src/Settings.php:36
+#: src/Settings.php:113
 msgid "Subscribe"
 msgstr "Zapisz się"
 
-#: src/Settings.php:38
+#: src/Settings.php:114
 msgid "I agree to receive the newsletter by email. I can unsubscribe at any time."
 msgstr "Zgadzam się na otrzymywanie newslettera e-mailem. Mogę się wypisać w każdej chwili."
 
-#: src/Settings.php:39
+#: src/Settings.php:115
 msgid "Thanks! Please check your inbox and confirm your email address."
 msgstr "Dziękujemy! Sprawdź skrzynkę i potwierdź swój adres e-mail."
 
-#: src/Settings.php:44
+#: src/Settings.php:116
 msgid "Send me news and offers by email. I can unsubscribe at any time."
 msgstr "Chcę otrzymywać nowości i oferty e-mailem. Mogę się wypisać w każdej chwili."
 
-#: src/Settings.php:47
+#: src/Settings.php:117
 msgid "Please confirm your subscription"
 msgstr "Potwierdź zapis do newslettera"
 
-#: src/Settings.php:48
+#: src/Settings.php:118
 msgid ""
 "Hi {first_name|there},\n"
 "\n"
@@ -1647,15 +1647,15 @@ msgstr ""
 "\n"
 "Jeśli to nie Twoja prośba, zignoruj tę wiadomość."
 
-#: src/Settings.php:49
+#: src/Settings.php:119
 msgid "Confirm my subscription"
 msgstr "Potwierdzam zapis"
 
-#: src/Settings.php:51
+#: src/Settings.php:120
 msgid "Welcome to {site_name}"
 msgstr "Witamy w {site_name}"
 
-#: src/Settings.php:52
+#: src/Settings.php:121
 msgid ""
 "Hi {first_name|there},\n"
 "\n"
@@ -1665,11 +1665,11 @@ msgstr ""
 "\n"
 "Dziękujemy za potwierdzenie. Jesteś już na naszej liście."
 
-#: src/Settings.php:54
+#: src/Settings.php:122
 msgid "You have been unsubscribed"
 msgstr "Wypisano Cię z newslettera"
 
-#: src/Settings.php:55
+#: src/Settings.php:123
 msgid ""
 "Hi {first_name|there},\n"
 "\n"
@@ -1679,7 +1679,7 @@ msgstr ""
 "\n"
 "Nie będziesz już otrzymywać newslettera od {site_name}."
 
-#: src/Settings.php:68
+#: src/Settings.php:124
 msgid "Here is your thank-you coupon:"
 msgstr "Oto Twój kupon w podziękowaniu:"
 
@@ -1703,11 +1703,11 @@ msgstr "Ten adres e-mail jest już na liście."
 msgid "To mark someone as confirmed, say how they gave consent. Otherwise choose \"Pending\" and send them a confirmation email."
 msgstr "Aby oznaczyć kogoś jako potwierdzonego, podaj, w jaki sposób wyraził zgodę. W przeciwnym razie wybierz „Oczekujące” i wyślij prośbę o potwierdzenie."
 
-#: src/SystemEmails.php:40
+#: src/SystemEmails.php:52
 msgid "You are already subscribed"
 msgstr "Już otrzymujesz nasz newsletter"
 
-#: src/SystemEmails.php:41
+#: src/SystemEmails.php:53
 msgid ""
 "Hi {first_name|there},\n"
 "\n"
@@ -1766,6 +1766,6 @@ msgctxt "block keyword"
 msgid "subscribe"
 msgstr "zapis"
 
-#: src/Admin/CampaignsPage.php:293
+#: src/Admin/CampaignsPage.php:294
 msgid "Waiting because your limit of emails per hour is reached. Sending continues by itself."
 msgstr "Kampania czeka, bo osiągnięto limit wiadomości na godzinę. Wysyłka ruszy dalej sama."

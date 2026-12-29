@@ -3,7 +3,7 @@
  * Plugin Name:       Freesletter
  * Plugin URI:        https://github.com/ShimmyTheDev/freesletter
  * Description:       A free WordPress and WooCommerce newsletter: lists, double opt-in, campaigns, coupons and analytics, sent from your own site.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            ShimmyTheDev
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FREESLETTER_VERSION', '0.1.0' );
+define( 'FREESLETTER_VERSION', '0.1.1' );
 define( 'FREESLETTER_REPO', 'ShimmyTheDev/freesletter' );
 define( 'FREESLETTER_FILE', __FILE__ );
 define( 'FREESLETTER_DIR', plugin_dir_path( __FILE__ ) );

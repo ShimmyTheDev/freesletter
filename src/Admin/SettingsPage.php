@@ -273,9 +273,13 @@ final class SettingsPage {
 	 */
 	public static function test_email(): void {
 		$email = Admin::post( 'email' );
-		$text  = __( 'If you can read this, your site can send email. Check that it did not land in the spam folder.', 'freesletter' );
-		$html  = Renderer::personalize( Renderer::build( 'system', '<p>' . esc_html( $text ) . '</p>', __( 'Test email', 'freesletter' ) ), \Freesletter\Campaigns::sample_reader( $email ) );
-		$ok    = is_email( $email ) && Mailer::send( $email, __( 'Freesletter test email', 'freesletter' ), $html );
+		$ok    = is_email( $email ) && Plugin::in_site_language(
+			static function () use ( $email ) {
+				$text = __( 'If you can read this, your site can send email. Check that it did not land in the spam folder.', 'freesletter' );
+				$html = Renderer::build( 'system', '<p>' . esc_html( $text ) . '</p>', __( 'Test email', 'freesletter' ) );
+				return Mailer::send( $email, __( 'Freesletter test email', 'freesletter' ), Renderer::personalize( $html, \Freesletter\Campaigns::sample_reader( $email ) ) );
+			}
+		);
 		Admin::done(
 			Admin::url( 'settings', array( 'tab' => 'sending' ) ),
 			/* translators: %s: error message */

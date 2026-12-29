@@ -20,6 +20,7 @@ final class Settings {
 	 * Default values. Types here decide how input is cleaned.
 	 */
 	public static function defaults(): array {
+		$texts = self::default_texts();
 		return array(
 			// Sender.
 			'from_name'                 => wp_specialchars_decode( get_option( 'blogname' ), ENT_QUOTES ),
@@ -32,27 +33,27 @@ final class Settings {
 			'logo_url'                  => '',
 			// Signup.
 			'double_optin'              => true,
-			'form_heading'              => __( 'Join our newsletter', 'freesletter' ),
-			'form_button'               => __( 'Subscribe', 'freesletter' ),
+			'form_heading'              => $texts['form_heading'],
+			'form_button'               => $texts['form_button'],
 			'form_ask_name'             => true,
-			'consent_text'              => __( 'I agree to receive the newsletter by email. I can unsubscribe at any time.', 'freesletter' ),
-			'success_message'           => __( 'Thanks! Please check your inbox and confirm your email address.', 'freesletter' ),
+			'consent_text'              => $texts['consent_text'],
+			'success_message'           => $texts['success_message'],
 			'rate_limit'                => 10,
 			'log_ip'                    => true,
 			'checkout_optin'            => true,
 			'registration_optin'        => true,
-			'checkout_label'            => __( 'Send me news and offers by email. I can unsubscribe at any time.', 'freesletter' ),
+			'checkout_label'            => $texts['checkout_label'],
 			'shop_list'                 => 0,
 			// System emails.
-			'confirm_subject'           => __( 'Please confirm your subscription', 'freesletter' ),
-			'confirm_body'              => __( "Hi {first_name|there},\n\nPlease confirm that you want to receive the newsletter from {site_name}.\n\nIf you did not ask for this, you can ignore this email.", 'freesletter' ),
-			'confirm_button'            => __( 'Confirm my subscription', 'freesletter' ),
+			'confirm_subject'           => $texts['confirm_subject'],
+			'confirm_body'              => $texts['confirm_body'],
+			'confirm_button'            => $texts['confirm_button'],
 			'welcome_enabled'           => true,
-			'welcome_subject'           => __( 'Welcome to {site_name}', 'freesletter' ),
-			'welcome_body'              => __( "Hi {first_name|there},\n\nThanks for confirming. You are now on our list.", 'freesletter' ),
+			'welcome_subject'           => $texts['welcome_subject'],
+			'welcome_body'              => $texts['welcome_body'],
 			'goodbye_enabled'           => false,
-			'goodbye_subject'           => __( 'You have been unsubscribed', 'freesletter' ),
-			'goodbye_body'              => __( "Hi {first_name|there},\n\nYou will not receive any more newsletters from {site_name}.", 'freesletter' ),
+			'goodbye_subject'           => $texts['goodbye_subject'],
+			'goodbye_body'              => $texts['goodbye_body'],
 			// Coupon.
 			'coupon_enabled'            => false,
 			'coupon_type'               => 'percent',
@@ -65,7 +66,7 @@ final class Settings {
 			'coupon_free_shipping'      => false,
 			'coupon_exclude_products'   => '',
 			'coupon_exclude_categories' => '',
-			'coupon_text'               => __( 'Here is your thank-you coupon:', 'freesletter' ),
+			'coupon_text'               => $texts['coupon_text'],
 			// Sending.
 			'hourly_limit'              => 200,
 			'batch_size'                => 25,
@@ -82,6 +83,61 @@ final class Settings {
 			'manager_roles'             => array( 'shop_manager' ),
 			'delete_on_uninstall'       => false,
 		);
+	}
+
+	/**
+	 * Default texts for subscribers, in the language of the site.
+	 */
+	public static function default_texts(): array {
+		static $cache = array();
+		if ( determine_locale() === get_locale() ) {
+			return self::translated_texts();
+		}
+		$locale = get_locale();
+		if ( ! isset( $cache[ $locale ] ) ) {
+			$texts = Plugin::in_site_language( array( self::class, 'translated_texts' ) );
+			if ( ! did_action( 'wp_loaded' ) ) {
+				return $texts; // Translations may not be ready yet.
+			}
+			$cache[ $locale ] = $texts;
+		}
+		return $cache[ $locale ];
+	}
+
+	/**
+	 * Default texts for subscribers, in the current language.
+	 */
+	public static function translated_texts(): array {
+		return array(
+			'form_heading'    => __( 'Join our newsletter', 'freesletter' ),
+			'form_button'     => __( 'Subscribe', 'freesletter' ),
+			'consent_text'    => __( 'I agree to receive the newsletter by email. I can unsubscribe at any time.', 'freesletter' ),
+			'success_message' => __( 'Thanks! Please check your inbox and confirm your email address.', 'freesletter' ),
+			'checkout_label'  => __( 'Send me news and offers by email. I can unsubscribe at any time.', 'freesletter' ),
+			'confirm_subject' => __( 'Please confirm your subscription', 'freesletter' ),
+			'confirm_body'    => __( "Hi {first_name|there},\n\nPlease confirm that you want to receive the newsletter from {site_name}.\n\nIf you did not ask for this, you can ignore this email.", 'freesletter' ),
+			'confirm_button'  => __( 'Confirm my subscription', 'freesletter' ),
+			'welcome_subject' => __( 'Welcome to {site_name}', 'freesletter' ),
+			'welcome_body'    => __( "Hi {first_name|there},\n\nThanks for confirming. You are now on our list.", 'freesletter' ),
+			'goodbye_subject' => __( 'You have been unsubscribed', 'freesletter' ),
+			'goodbye_body'    => __( "Hi {first_name|there},\n\nYou will not receive any more newsletters from {site_name}.", 'freesletter' ),
+			'coupon_text'     => __( 'Here is your thank-you coupon:', 'freesletter' ),
+		);
+	}
+
+	/**
+	 * Remove stored texts that are the same as the given defaults, so that they follow the language of the site.
+	 *
+	 * @param array $stored Stored settings.
+	 * @param array $texts  Default texts.
+	 */
+	public static function without_defaults( array $stored, array $texts ): array {
+		foreach ( $texts as $key => $text ) {
+			if ( isset( $stored[ $key ] ) && str_replace( "\r\n", "\n", $stored[ $key ] ) === $text ) {
+				unset( $stored[ $key ] );
+			}
+		}
+		return $stored;
 	}
 
 	/**
@@ -126,7 +182,7 @@ final class Settings {
 				$clean[ $key ] = self::clean( $key, $input[ $key ], $default );
 			}
 		}
-		update_option( self::OPTION, $clean );
+		update_option( self::OPTION, self::without_defaults( $clean, self::default_texts() ) );
 		if ( array_key_exists( 'manager_roles', $input ) ) {
 			Schema::sync_roles();
 		}

@@ -53,6 +53,24 @@ final class Plugin {
 	}
 
 	/**
+	 * Run something in the language of the site. In the dashboard, and in background work
+	 * started from it, WordPress uses the language of the user's own profile instead.
+	 *
+	 * @param callable $callback What to run.
+	 * @return mixed Result of the callback.
+	 */
+	public static function in_site_language( callable $callback ) {
+		$switched = did_action( 'init' ) && determine_locale() !== get_locale() && switch_to_locale( get_locale() );
+		try {
+			return $callback();
+		} finally {
+			if ( $switched ) {
+				restore_previous_locale();
+			}
+		}
+	}
+
+	/**
 	 * Whether WooCommerce is active.
 	 */
 	public static function has_woo(): bool {

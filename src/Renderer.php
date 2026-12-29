@@ -55,6 +55,13 @@ final class Renderer {
 	}
 
 	/**
+	 * Start content of each template, in the language of the site.
+	 */
+	public static function starters(): array {
+		return Plugin::in_site_language( static fn() => wp_list_pluck( self::templates(), 'content' ) );
+	}
+
+	/**
 	 * Merge tags with descriptions, for the help panel.
 	 */
 	public static function tags(): array {
@@ -89,6 +96,18 @@ final class Renderer {
 	 * @param string $preheader Preview text.
 	 */
 	public static function build( string $template, string $content, string $heading = '', string $preheader = '' ): string {
+		return Plugin::in_site_language( static fn() => self::build_now( $template, $content, $heading, $preheader ) );
+	}
+
+	/**
+	 * Build it in the current language.
+	 *
+	 * @param string $template  Template name.
+	 * @param string $content   HTML content with merge tags.
+	 * @param string $heading   Headline.
+	 * @param string $preheader Preview text.
+	 */
+	private static function build_now( string $template, string $content, string $heading, string $preheader ): string {
 		// The rich-text editor puts http:// in front of tags used as links.
 		$content = preg_replace( '#https?://(\{(?:unsubscribe|preferences|site)_url\})#', '$1', $content );
 		$content = self::shared_tags( $content );

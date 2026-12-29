@@ -35,6 +35,18 @@ final class SystemEmails {
 	 * @return array{0: string, 1: string, 2: string}
 	 */
 	public static function render( string $type, object $subscriber, array $extra = array() ): array {
+		return Plugin::in_site_language( static fn() => self::render_now( $type, $subscriber, $extra ) );
+	}
+
+	/**
+	 * Build it in the current language.
+	 *
+	 * @param string $type       Email type.
+	 * @param object $subscriber Subscriber row.
+	 * @param array  $extra      Optional coupon code.
+	 * @return array{0: string, 1: string, 2: string}
+	 */
+	private static function render_now( string $type, object $subscriber, array $extra ): array {
 		$coupon = (string) ( $extra['coupon'] ?? '' );
 		if ( 'already' === $type ) {
 			$subject = __( 'You are already subscribed', 'freesletter' );

@@ -51,7 +51,7 @@ final class CampaignsPage {
 			'subject'     => '',
 			'preheader'   => '',
 			'template'    => 'announcement',
-			'content'     => Renderer::templates()['announcement']['content'],
+			'content'     => Renderer::starters()['announcement'],
 			'coupon_code' => '',
 			'audience'    => array(),
 			'status'      => 'draft',
@@ -122,6 +122,7 @@ final class CampaignsPage {
 	 */
 	private static function editor( object $c ): void {
 		$templates = Renderer::templates();
+		$starters  = Renderer::starters();
 		$a         = Segments::sanitize( $c->audience );
 		$id        = (int) $c->id;
 		?>
@@ -144,7 +145,7 @@ final class CampaignsPage {
 				<h2><?php esc_html_e( 'Template', 'freesletter' ); ?></h2>
 				<div class="freesletter-templates">
 				<?php foreach ( $templates as $key => $template ) : ?>
-					<label><input type="radio" name="template" value="<?php echo esc_attr( $key ); ?>" data-content="<?php echo esc_attr( $template['content'] ); ?>"<?php checked( $c->template, $key ); ?>>
+					<label><input type="radio" name="template" value="<?php echo esc_attr( $key ); ?>" data-content="<?php echo esc_attr( $starters[ $key ] ?? '' ); ?>"<?php checked( $c->template, $key ); ?>>
 					<span class="freesletter-thumb is-<?php echo esc_attr( $key ); ?>" aria-hidden="true"><i></i><i></i><i></i></span>
 					<strong><?php echo esc_html( $template['label'] ); ?></strong><span class="description"><?php echo esc_html( $template['help'] ); ?></span></label>
 				<?php endforeach; ?>

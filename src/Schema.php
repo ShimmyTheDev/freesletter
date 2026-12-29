@@ -14,7 +14,7 @@ defined( 'ABSPATH' ) || exit;
  */
 final class Schema {
 
-	private const VERSION = 1;
+	private const VERSION = 2;
 
 	/**
 	 * Full name of a plugin table.
@@ -76,6 +76,23 @@ final class Schema {
 				$role->remove_cap( 'freesletter_manage' );
 			}
 		}
+	}
+
+	/**
+	 * Version 0.1.0 stored the default texts in the language of the user who saved the settings.
+	 * Forget the unchanged English ones, so that the site's own language is used.
+	 */
+	private static function migrate_2(): void {
+		$stored = get_option( Settings::OPTION );
+		if ( ! is_array( $stored ) ) {
+			return;
+		}
+		$switched = switch_to_locale( 'en_US' );
+		$english  = Settings::translated_texts();
+		if ( $switched ) {
+			restore_previous_locale();
+		}
+		update_option( Settings::OPTION, Settings::without_defaults( $stored, $english ) );
 	}
 
 	/**
