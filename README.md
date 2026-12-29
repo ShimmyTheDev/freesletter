@@ -14,6 +14,27 @@ A free WordPress and WooCommerce newsletter plugin. It sends from your own site,
 
 It works without WooCommerce; the shop features appear when WooCommerce is active. English and Polish are included.
 
+## Screenshots
+
+![Overview: subscriber numbers, list growth and the latest campaigns](docs/screenshots/overview.png)
+
+<details>
+<summary>More: campaigns, subscribers, import and export, settings</summary>
+
+**Campaigns**
+![Campaigns with status, sent emails, opens and clicks](docs/screenshots/campaigns.png)
+
+**Subscribers**
+![Subscribers with status, lists, source and signup date](docs/screenshots/subscribers.png)
+
+**Import and export**
+![CSV import that asks about consent, and CSV export](docs/screenshots/import_export.png)
+
+**Settings**
+![Settings for the signup coupon](docs/screenshots/settings.png)
+
+</details>
+
 ## Install
 
 1. Download `freesletter.zip` from the [latest release](https://github.com/ShimmyTheDev/freesletter/releases/latest).

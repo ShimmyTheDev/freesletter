@@ -58,6 +58,14 @@ A website cannot see bounced email. You can mark addresses as bounced yourself.
 
 Not yet.
 
+== Screenshots ==
+
+1. Overview: subscriber numbers, list growth and the latest campaigns
+2. Campaigns with status, sent emails, opens and clicks
+3. Subscribers with status, lists, source and signup date
+4. CSV import that asks about consent, and CSV export
+5. Settings for the signup coupon
+
 == Changelog ==
 
 {{changelog}}
