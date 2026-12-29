@@ -17,7 +17,7 @@ gh api -X PUT "repos/$repo/vulnerability-alerts" --silent
 gh api -X PUT "repos/$repo/actions/permissions/workflow" -f default_workflow_permissions=read -F can_approve_pull_request_reviews=false --silent
 gh api -X PUT "repos/$repo/actions/permissions/fork-pr-contributor-approval" -f approval_policy=all_external_contributors --silent
 # main: changes by pull request with passing tests; no force push, no deletion. The owner may bypass in an emergency.
-gh api "repos/$repo/rulesets" --jq '.[] | select(.name == "main") | .id' | while read -r id; do gh api -X DELETE "repos/$repo/rulesets/$id" --silent; done
+gh api "repos/$repo/rulesets" --jq '.[] | select(.name == "main" or .name == "releases") | .id' | while read -r id; do gh api -X DELETE "repos/$repo/rulesets/$id" --silent; done
 gh api -X POST "repos/$repo/rulesets" --silent --input - <<'J'
 {
   "name": "main", "target": "branch", "enforcement": "active",
@@ -28,6 +28,15 @@ gh api -X POST "repos/$repo/rulesets" --silent --input - <<'J'
     { "type": "pull_request", "parameters": { "required_approving_review_count": 0, "dismiss_stale_reviews_on_push": false, "require_code_owner_review": false, "require_last_push_approval": false, "required_review_thread_resolution": false } },
     { "type": "required_status_checks", "parameters": { "strict_required_status_checks_policy": false, "required_status_checks": [{ "context": "Tests passed" }] } }
   ]
+}
+J
+# Version tags publish releases, so only the owner may create, move or delete them.
+gh api -X POST "repos/$repo/rulesets" --silent --input - <<'J'
+{
+  "name": "releases", "target": "tag", "enforcement": "active",
+  "bypass_actors": [{ "actor_id": 5, "actor_type": "RepositoryRole", "bypass_mode": "always" }],
+  "conditions": { "ref_name": { "include": ["refs/tags/v*"], "exclude": [] } },
+  "rules": [{ "type": "creation" }, { "type": "update" }, { "type": "deletion" }]
 }
 J
 echo "Done. For Claude's checks, add a key with a spending limit:  gh secret set ANTHROPIC_API_KEY --repo $repo"

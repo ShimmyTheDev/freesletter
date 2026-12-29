@@ -16,6 +16,10 @@ jobs:
       - run: composer lint
       - run: composer validate --strict
       - run: bin/build.sh
+      - name: Check the issue forms
+        run: |
+          pipx run check-jsonschema==0.40.0 --schemafile https://json.schemastore.org/github-issue-forms.json .github/ISSUE_TEMPLATE/bug.yml .github/ISSUE_TEMPLATE/feature.yml
+          pipx run check-jsonschema==0.40.0 --schemafile https://json.schemastore.org/github-issue-config.json .github/ISSUE_TEMPLATE/config.yml
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 25
